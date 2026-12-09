@@ -1,24 +1,24 @@
 {
   "meta": {
     "schema_version": "1.4",
-    "generated_at": "2026-11-27T11:12:30+09:00",
-    "total_organizations": 328,
-    "total_products": 137,
-    "classified_organizations": 323,
+    "generated_at": "2026-12-10T02:47:40+09:00",
+    "total_organizations": 330,
+    "total_products": 167,
+    "classified_organizations": 325,
     "unclassified_organizations": 5,
     "source_database_schema": "v9+organization_profiles/1.3",
-    "source_database_sha256": "d02e33ac65dfe64a5dd3f1ba931da90ec067d57ca43a30849b6036ce5d354454",
-    "total_source_organizations": 329,
+    "source_database_sha256": "c0eb11ee0b06cfe816df6f05f4aaaa30d4717cbbd550d7504c92990f496994bf",
+    "total_source_organizations": 331,
     "relationship_only_organizations": 1,
     "total_company_introductions": 324,
-    "missing_company_introductions": 4,
+    "missing_company_introductions": 6,
     "total_editorial_profiles": 170,
     "total_nia_registration_profiles": 31,
-    "total_display_entries": 338,
+    "total_display_entries": 368,
     "unclassified_business_organizations": 1,
     "integrated_survey_organizations": 2,
     "integrated_survey_responses": 2,
-    "survey1_organizations": 125,
+    "survey1_organizations": 154,
     "survey2_organizations": 38
   },
   "taxonomies": {
@@ -946,10 +946,34 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.opents.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000140",
+          "name": "ORAI(Open TS Real-time AI)",
+          "description": "MES에 탑재된 LLM 기반 AI Agent",
+          "core_technology": "LLG, RAG, MCP",
+          "target_market": "제조업 전체",
+          "competitors": "chatGPT",
+          "core_competitiveness": "가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "자체 기술력 개발로 인한 원가 절감, 온프라미스에서도 원활한 운영 가능, 사용자 편의성 높은 GUI",
+          "use_cases": "세영테크놀러지 MES",
+          "technology_domains": [
+            "foundation_infrastructure"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "logistics_scm_fulfillment"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -1026,13 +1050,17 @@
       "summary": "공장 자동화와 스마트팩토리·MES·SCM 통합 솔루션을 제공한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "foundation_infrastructure",
         "domain_specific_agent_service"
       ],
       "business_domains": [
-        "manufacturing_smart_factory"
+        "manufacturing_smart_factory",
+        "logistics_scm_fulfillment"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -1404,10 +1432,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.kaoni.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000158",
+          "name": "ezEKP2026",
+          "description": "그룹웨어&협업시스템 , 전분야",
+          "core_technology": ".NET / JAVA 기반의 포탈,메일,일정,전자결재,게시판, 자원관리,메신저,모바일 등의 기업내 업무시스템을 제공하고 있습니다.",
+          "target_market": "전분야(제조,공공,교육,금융) / 중소기업 이상 기업 전체 (국내외)",
+          "competitors": "더존, 핸디소프트, 나온소프트,코비젼 등",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "26년 동안 4,000여 고객사를 통한 SaaS 서비스, 온프라미스 국축형을 지원하면서  운영 노하우 및 구축 노하우 와 VOC를 통한  고객 요청 사항을 제품화에 포함 하므로써 타사 대비 경쟁력을 가지고 있다고 판단을 합니다.",
+          "use_cases": "KT, 금융감독원, 우리금융, 두산인프라코어 , 고려대의료원, 고려대 등 다양한 분야에 고객이 사용을 하고 있습니다.",
+          "technology_domains": [
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "public_safety_defense",
+            "general_enterprise"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -1493,14 +1546,18 @@
       "summary": "ezEKP365: 기업의 협업과 업무 관리를 지원하는 클라우드 그룹웨어.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "agent_builder_framework",
         "domain_specific_agent_service"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
         "public_safety_defense",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -1597,10 +1654,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "http://www.gubimeta.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000166",
+          "name": "가상훈련시뮬레이터/건설기계 AI 에이전트",
+          "description": "건설기계/농기계 제조기업, 정비센터, 교육/훈련기관",
+          "core_technology": "가상현실과 장비조작기 제어기술에 기반한 가상시뮬레이션 기술, 온프레미스 기반한 AI 학습기술",
+          "target_market": "건설/농기계 제조기업, 운전자, 정비사 등",
+          "competitors": "ChatGPT, Claude",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 보안기술",
+          "differentiation": "건설농기계 전문기업과의 신뢰성에 기반하여 Vertical Knowledge를 AI 학습",
+          "use_cases": "굴착기 가상훈련기의 상용화(네이버스토어 렌탈), 지게차 정비어시스턴트의 운영",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "agriculture_fisheries_smartfarm",
+            "general_enterprise"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -1672,10 +1754,14 @@
         "domain_specific_agent_service"
       ],
       "business_domains": [
-        "manufacturing_smart_factory"
+        "manufacturing_smart_factory",
+        "agriculture_fisheries_smartfarm",
+        "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -3282,10 +3368,35 @@
       "org_type": "기관",
       "alliance_member_status": "회원사",
       "website": "http://kmda.re.kr/",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000147",
+          "name": "데이터 가공 및 분석 서비스",
+          "description": "IT업계/의료진",
+          "core_technology": "빅데이터 전처리 및 분석",
+          "target_market": "IT서비스업계 헬스케어시장/ IT업계 의료계",
+          "competitors": "헬스케어서비스",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등)",
+          "differentiation": "연구연계능력",
+          "use_cases": "없음",
+          "technology_domains": [
+            "foundation_infrastructure"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "healthcare_bio_medical",
+            "energy_power_smartgrid"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "not_applicable"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "industry_support",
@@ -3363,14 +3474,19 @@
       "summary": "의료 데이터의 정제와 표준화, 개인정보 보호, AI 기반 의사결정 지원을 등록자료의 주요 활동 분야로 제시했다.",
       "summary_source": "nia_registration",
       "technology_domains": [
+        "foundation_infrastructure",
         "domain_specific_agent_service",
         "ai_trust_security"
       ],
       "business_domains": [
-        "healthcare_bio_medical"
+        "manufacturing_smart_factory",
+        "healthcare_bio_medical",
+        "energy_power_smartgrid"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "not_applicable"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -4176,10 +4292,36 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.dreamsecurity.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000162",
+          "name": "Magic ICAM, Magic ZTA",
+          "description": "사용자 및 단말의 신원과 보안 상태를 검증하고 인가된 업무시스템에만 접근할 수 있도록 통제하는 제로트러스트 기반 접근통제 솔루션, N2SF/제로트러스트 도입 공공·금융기관 및 AI Agent 및 AI 업무 앱 도입 기업·기관",
+          "core_technology": "신원·자격·계정·권한 라이프사이클 자동화, IAM·SSO·MFA 연계 및 네트워크·웹·API 통합 접근통제",
+          "target_market": "국내외 N2SF/제로트러스트 도입 공공·금융기관 및 AI Agent 및 AI 업무 앱 도입 기업·기관",
+          "competitors": "OKTA, 팔로알토",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "자체 PKI·인증·신원관리 기술과 SDP·Access Proxy·API Gateway 기술을 결합하여 신원관리부터 실제 업무시스템 접근통제까지 일원화된 제로트러스트 보안체계 제공",
+          "use_cases": "한국연구재단 N2SF 외 공공기관, 금융기관 및 일반 기업에 SSO, IAM, MFA 솔루션을 다수 공급하여 안정적인 구축·운영 실적 확보",
+          "technology_domains": [
+            "agent_builder_framework",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "finance_insurance_fintech",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -4257,13 +4399,20 @@
       "summary": "인증·암호·전자문서 보안과 제로트러스트 솔루션을 제공한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "agent_builder_framework",
+        "ai_trust_security",
         "other_technology"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "finance_insurance_fintech",
+        "public_safety_defense",
         "developer_tools_it_infrastructure"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -6997,10 +7146,34 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.marketpilot.it",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000167",
+          "name": "마켓파일럿 AI 마케팅 에이전트 파이(Pi)",
+          "description": "매장·상품·회사 이름 하나를 넣으면 AI 에이전트 파이가 네이버 플레이스 순위, 검색 수요, AI 검색 노출을 진단하고 알맞은 마케팅(블로그 후기, 카페 글, 언론 기사, 광고, 인플루언서, 해외 매체)을 추천합니다. 고객이 고른 상품은 주문과 집행까지 이어지고, 집행 뒤에는 순위를 다시 재서 결과를 보여 줍니다. 주요 고객은 오프라인 매장을 운영하는 자영업자, 온라인 셀러, 스타트업과 중소기업, 한국 시장에 들어오려는 해외 브랜드입니다.",
+          "core_technology": "매장과 상품의 공개 데이터(플레이스 순위, 검색량, 리뷰)를 모아 진단 규칙과 LLM으로 진단 보고서를 만드는 엔진이 중심입니다. 에이전트는 작업 전에 사내 업무 규칙 원장을 읽고 따르며, 만든 문장의 숫자를 원 데이터와 대조해 틀린 숫자가 고객에게 나가지 않게 막습니다. 주문 뒤 협력 업체 접수, 결과 회수, 순위 재측정은 주문 상태 관리 시스템이 자동으로 돌립니다(특허 출원 5건).",
+          "target_market": "국내 자영업자(소상공인 약 613만 곳), 온라인 셀러, 중소기업과 한국 진출을 준비하는 해외 브랜드(미국, 인도, 태국 등)",
+          "competitors": "국내 중소 마케팅 대행사, 플랫폼 자동 광고(네이버·메타·구글)",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "광고 플랫폼에서 살 수 없는 블로그 후기, 카페 글, 언론 기사까지 한 화면에서 진단하고 주문해 집행하며, 집행 뒤 순위를 다시 재서 효과를 숫자로 보여 줍니다. 국내 19개 채널과 해외 12개국 집행을 같은 주문 흐름으로 처리합니다.",
+          "use_cases": "2026년 4월 설립 뒤 자영업자, 기업, 해외 브랜드의 마케팅을 집행하고 있으며 파이 무료 진단은 1,500건을 넘었습니다. 미국, 인도, 태국 브랜드가 직접 결제해 한국 마케팅을 맡겼고, 9개국 18곳과 마케팅 협력 MOU를 맺었습니다. 2026년 12월 6G 서비스 시나리오 공모전 대상(부총리 겸 과학기술정보통신부 장관상)을 비롯해 수상 12건이 있습니다.",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "marketing_advertising_sales",
+            "commerce_retail"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "single_agent_autonomous"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -7084,8 +7257,10 @@
         "marketing_advertising_sales",
         "commerce_retail"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "single_agent_autonomous"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -7380,10 +7555,57 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.mangocloud.io",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000149",
+          "name": "HeyMango(헤이망고) 서비스",
+          "description": "생성형 AI 서비스로 주로 공사공단, 행정기관 등 정부 부처 기관에 폐쇄형 AI 서비스 구축",
+          "core_technology": "문서 데이터 전처리, 정형 데이터 전처리 등 RAG 활용 데이터 전처리",
+          "target_market": "공사공단 / 국내",
+          "competitors": "타임리GPT",
+          "core_competitiveness": "기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "조달혁신제품 지정으로 인한 판매 판로 확대 가능",
+          "use_cases": "부산연구원의 연구자료 기반의 생성형 AI 서비스를 구축하여, 기관 내부 연구 성과 및 연구활용에 AI 서비스 적용 및 활용",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        },
+        {
+          "product_id": "PRD000141",
+          "name": "헤이망고 솔루션 라인업 4종 (sLLM, RAG, LLM 라우터, AI 게이트웨이)",
+          "description": "생성형 AI 서비스 / 공공기관 및 민간기업",
+          "core_technology": "생성형 AI 기반 플랫폼 서비스(헤이망고 V1.0 및 헤이망고 RAG V1.0)를 운영하고 있으며,\n올해는 다양한 멀티 LLM 선택 활용하는 라우팅 서비스(헤이망고 LLM 라우터)와 C/S/O  등급 분류가 자동화되는 AI 활용 판별 서비스인 AI 게이트웨이까지 구성",
+          "target_market": "공공기관 및 민간기업 (AI 및 AI 관련 보안 니즈 고객)",
+          "competitors": "와이즈넛, 코난테크놀로지, 솔트룩스",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등)",
+          "differentiation": "특징적인 건, 이 4종이 점차 Mix & Match 되어 통합 솔루션으로도 활용될 수 있어, AI에 대한 보안이나 활용도 측면에서 점차 개선될 수 있음",
+          "use_cases": "부산광역시청(AI 게이트웨이 최초 활용 사례)\n주택도시보증공사, 소상공인시장진흥공단 등(헤이망고 AI 기반의 대민 상담 챗봇 사례)\n부산연구원, 한국승강기안전공단 등 (내부 구축)",
+          "technology_domains": [
+            "agent_builder_framework",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -7459,13 +7681,19 @@
       "summary": "헤이망고: 복잡한 설정 없이 이용할 수 있는 생성형 AI 기반 서비스.",
       "summary_source": "editorial_research",
       "technology_domains": [
-        "domain_specific_agent_service"
+        "foundation_infrastructure",
+        "agent_builder_framework",
+        "domain_specific_agent_service",
+        "ai_trust_security"
       ],
       "business_domains": [
+        "public_safety_defense",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -8640,10 +8868,36 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.bound4.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000157",
+          "name": "드로파이(DroPai)",
+          "description": "드로파이(DroPai)는 전문가의 판단 근거와 업무 처리 방식을 ‘행동지식’으로 축적해 AI가 실제 업무에 적용할 수 있는 규칙으로 바꾸는 플랫폼입니다. 실무자가 예외를 처리하거나 결과를 수정한 이유를 반영해 이 규칙을 개선합니다. 주요 고객은 심사·승인 기준을 업무 에이전트(Agentic AI)에 적용하려는 금융·보험사와 숙련자의 작업 기준을 현장 로봇(Physical AI)에 반영하려는 제조·로봇 기업입니다.",
+          "core_technology": "드로파이(DroPai)는 전문가의 판단 근거와 행동 결과를 상황별로 라벨링하고 지식그래프로 연결해 산업별 행동지식을 구조화합니다.\n데이터 계보(Data Lineage)를 따라 AI의 판단에 쓰인 원천 데이터와 적용 기준을 역추적해 수정이 필요한 항목을 선별합니다.\n전문가의 검수 결과와 수정 근거를 지식그래프에 반영해 Agentic AI의 업무 규칙과 Physical AI의 현장 작업 기준을 개선합니다.",
+          "target_market": "국내외 / 엔터프라이즈 고객",
+          "competitors": "로보플로우(Roboflow), 스케일 AI(Physical AI Data Engine)",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등)",
+          "differentiation": "드로파이는 전문가가 어떤 상황에서 왜 AI의 판단을 수정했는지를 원천 데이터와 연결해 기업 고유의 ‘행동지식’으로 축적합니다.\n이를 바탕으로 오류와 관련된 데이터와 규칙을 선별해 개선하고, 담당자나 모델이 바뀌어도 검증된 판단 기준을 업무 에이전트와 현장 로봇에 계속 적용할 수 있습니다.",
+          "use_cases": "드로파이를 먼저 도입한 협력사 10곳에서는 AI 데이터 파이프라인 구축 기간이 평균 2개월에서 약 2주로 줄었고, 데이터 처리 속도는 최대 8배 빨라졌습니다.\n바운드포는 신한카드에 금융 업무용 AI 에이전트의 학습 데이터를, 네이버랩스와 한국전자기술연구원(KETI)에는 자율주행·휴머노이드 로봇용 학습 데이터를 공급했습니다.\n삼성전자와 아모레퍼시픽도 바운드포의 AI 데이터 기술을 도입했으며, 바운드포가 데이터 구축·운영 분야에서 협업한 기업·기관은 누적 30곳 이상입니다.",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "logistics_scm_fulfillment",
+            "developer_tools_it_infrastructure"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "physical_ai_device_control"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -8721,13 +8975,19 @@
       "summary": "AI 학습 데이터 구축부터 데이터 팩토리 운영과 AI 비용 관리를 지원한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
-        "foundation_infrastructure"
+        "foundation_infrastructure",
+        "agent_builder_framework",
+        "domain_specific_agent_service"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "logistics_scm_fulfillment",
         "developer_tools_it_infrastructure"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "physical_ai_device_control"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -9145,10 +9405,33 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.view-tel.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000151",
+          "name": "헬스케어",
+          "description": "비침습 혈달계/혈당환자 피부 미용기/일반고객",
+          "core_technology": "인공지능을 이용한 혈당관리 및  AI 초음파 피부 측정",
+          "target_market": "혈당 환자 및 일반 피부 미용 고객",
+          "competitors": "비침습 혈당기 경우 국내 최초/피부 미용기기 -메디큐브",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등)",
+          "differentiation": "피부 미용기기 경우 피부 두께를 초음파를 이용한 딥러닝 예측으로 경쟁사에는 없는 기능",
+          "use_cases": "AI 피부 치료기는 최초 AI 기능 탑재로 양산 직전에 있음.\n비침습 혈당기 및 피부 치료기에 대한 사용방법 A/S 혈당관리 에이전트 기능 제공",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "healthcare_bio_medical"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -9226,13 +9509,16 @@
       "summary": "건강·뷰티·홈케어 기기와 통신 시스템·스마트기기 계측 장비를 개발한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "domain_specific_agent_service",
         "other_technology"
       ],
       "business_domains": [
         "healthcare_bio_medical"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -10513,6 +10799,75 @@
       "classification_source": null,
       "classification_completeness": "none",
       "classification_applicability": "organization_role_only",
+      "parent_org_id": null,
+      "parent_organization": null
+    },
+    {
+      "org_id": "ORG00331",
+      "display_name": "사유온",
+      "official_name": "사유온",
+      "aliases": [],
+      "org_type": "사업자",
+      "alliance_member_status": "회원사",
+      "website": "https://www.sayouon.com/",
+      "has_products": true,
+      "classification_status": "classified",
+      "products": [
+        {
+          "product_id": "PRD000155",
+          "name": "Tflex",
+          "description": "공공 특화 LLM 구축 솔루션 Tflex, 데이터 수집부터 전처리, 모델개발, 모델검증, AI Agent 등 AI 전과정을 자동 관리하는 플랫폼. 한글에 특화되어 있고, 안정적인 폐쇄형 로컬 AI 서비스를 추구하는 공공기관을 타깃으로 함.",
+          "core_technology": "학습용 합성 데이터 생성 엔진과 파인튜닝·추론 서빙 파이프라인을 개선하는 한편, 고객 데이터와 도메인 요구사항에 맞춘 특화 AI 모델 학습 및 검색·추론에 최적화됨.",
+          "target_market": "SLLM, Local LLM 기반의 AI 서비스를 추구하는 공공기관 및 중소기업",
+          "competitors": "Upstage, Pentasystem,",
+          "core_competitiveness": "가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "KISTI의 오랜 연구와 개발을 통해 만든 LLMOps 플랫폼을 기반으로 데이터 수집, 메타데이터 관리, AI Agent 솔루션을 융합하여 독보적인 공공 특화 폐쇄형 로컬 LLM 모델 구축 플랫폼",
+          "use_cases": "교통안전공단 포털 검색 개선 PoC에 활용",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "public_safety_defense",
+            "general_enterprise"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
+      "has_survey2": false,
+      "has_integrated_survey": false,
+      "ecosystem_role": "business_provider",
+      "editorial_profile": null,
+      "company_profile": {
+        "summary": null,
+        "source_type": null,
+        "source_label": null,
+        "status": "missing",
+        "company_confirmed": false,
+        "sources": [],
+        "checked_at": "2026-12-10"
+      },
+      "summary": null,
+      "summary_source": null,
+      "technology_domains": [
+        "agent_builder_framework",
+        "domain_specific_agent_service"
+      ],
+      "business_domains": [
+        "public_safety_defense",
+        "general_enterprise"
+      ],
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "survey",
+      "classification_completeness": "complete",
+      "classification_applicability": "product_or_service",
       "parent_org_id": null,
       "parent_organization": null
     },
@@ -13449,10 +13804,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "http://www.ciotsecurity.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000165",
+          "name": "멀티 에이전트형 AI 기반 기업정보 및 지식보호 통합 플랫폼",
+          "description": "멀티 에이전트 AI를 기반으로 기업의 핵심 기술, 영업비밀, 지식재산 및 중요 데이터를 보호하는 통합 AI 보안 플랫폼.\n- 알려진 악성코드뿐만 아니라 AI 기반 신규·변종 악성코드 및 랜섬웨어에 대한 AI 기반 탐지·차단\n- 임직원의 파일 및 데이터 이용 행위 분석을 통한 내부정보 유출 징후 탐지 및 위험도 평가\n- 탐지·조사·대응·감독 AI 에이전트 간 협업을 통한 보안 위협 분석 및 자동화 대응\n주요 고객은 핵심 기술 및 지식재산 보호가 필요한 대기업, 중견·중소기업, 첨단 제조기업, 금융기관, 공공기관 및 연구기관임.",
+          "core_technology": "① 탐지·조사·대응·감독 AI 에이전트 간 협업 및 계층형 지식베이스를 활용한 지능형 보안 위협 분석·대응 기술\n② 생성형 AI 모델(AE/VAE) 기반 신규·변종 악성코드 이상 탐지 및 불확실성 정량화(UQ)를 통한 탐지 신뢰도 향상 기술\n③ 사용자 행위 및 데이터 반출 패턴의 복합 분석·위험도 정량화를 통한 내부정보 유출 징후 탐지 및 대응 기술",
+          "target_market": "국내외 기업용 AI 사이버보안 시장, 엔드포인트 보안(EDR/XDR), 데이터 유출 방지(DLP) 및 내부자 위협 관리(ITM) 시장",
+          "competitors": "- CrowdStrike(미국) – Falcon Platform / Charlotte AI  - SentinelOne(미국) – Singularity Platform / Purple AI",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "• 독자적인 AE/VAE 기반 AI 탐지 모델과 불확실성 정량화(UQ) 기술을 활용한 신규·변종·미지 악성코드 탐지 및 AI 판단 신뢰성 확보\n• 탐지·조사·대응·감독 AI 에이전트 간 자율적 협업을 통한 지능형 위협 분석 및 자동화 대응\n• 악성코드·랜섬웨어 탐지부터 임직원의 핵심정보 반출 행위 분석 및 지식재산 유출 위험도 정량화까지 단일 플랫폼에서 통합 제공",
+          "use_cases": "• 미국 Texas A&M University 연구진과 국제공동연구를 수행하고, 미국 Earthling Security와 MOU 체결을 통해 현지 PoC 및 글로벌 사업화 추진",
+          "technology_domains": [
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "healthcare_bio_medical",
+            "finance_insurance_fintech"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -13521,13 +13901,19 @@
       "summary": "AI 융합보안과 정보유출 탐지 솔루션을 제공한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "agent_builder_framework",
         "ai_trust_security"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "healthcare_bio_medical",
+        "finance_insurance_fintech",
         "developer_tools_it_infrastructure"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -17678,10 +18064,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.i-art.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000144",
+          "name": "AI·XR 기반 드론 교육 및 전술/재난 훈련 시뮬레이터",
+          "description": "실제 드론의 비행 역학과 조종 환경을 가상 공간에 정밀 구현하여, 기체 파손이나 안전사고 위험 없이 조종 교육부터 고난도 임무(재난 대응, 특수 비행, 비상 상황 대처 등)까지 훈련할 수 있는 XR 시뮬레이터입니다.",
+          "core_technology": "- 실제 드론 제어기 수준의 세밀한 기체 파라미터 설정과 한국형 지형·기상·기체 고장 등 복합 환경 물리 시뮬레이션 기술 / 가상 환경 내 재난·위협 상황을 AI가 동적으로 생성·제어하고, 훈련자의 조종 데이터를 분석해 맞춤형 피드백을 제공하는 에이전틱 훈련 환경 구축 기술",
+          "target_market": "국방(군 드론 운용 부대), 공공기관(소방·경찰·지자체 재난 대응), 대학 및 드론 전문 교육원, 일반 B2C 사용자",
+          "competitors": "Liftoff (LuGus Studios), RealFlight (Horizon Hobby)",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "단순 게임형 시뮬레이터와 달리, 실제 기체 세팅 수준의 정밀 물리 엔진을 결합해 실전 전이 효과를 극대화했으며, PC부터 독립형 VR까지 다양한 플랫폼을 지원하며, 기체 고장·악천후·재난 등 실제 현장에서는 구현하기 어려운 비상 상황을 AI 기반 동적 시나리오로 안전하고 반복적으로 훈련할 수 있음.",
+          "use_cases": "현재 대학교 드론 비행 교육 시뮬레이터로 사용되고 있음.",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [
+            "드론 교육 / XR 훈련 시뮬레이션"
+          ],
+          "operating_models": [
+            "physical_ai_device_control"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -17767,14 +18178,18 @@
       "summary": "VR 기반 드론 교육훈련 시뮬레이션 시스템을 개발한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "domain_specific_agent_service",
         "other_technology"
       ],
       "business_domains": [
+        "public_safety_defense",
         "developer_tools_it_infrastructure",
         "other_industry_service"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "physical_ai_device_control"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -17790,10 +18205,37 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": null,
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000138",
+          "name": "Saas, Agent, Cloud, Security제품 군 전문 유통사",
+          "description": "상급종합병원, 종합병원, 2차병원, 1차의원, 건강검진센터",
+          "core_technology": "AB 솔루션 (서비스 솔루션으로서 의료기기 소모품 전국 물류와 병원 또는 건강검진센터의 원내 데이터 연동을 동시에 진행하는 서비스)",
+          "target_market": "국내 병의원, 건강검진센터",
+          "competitors": "없음. 독점 서비스",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "물류비용으로 전산연동과 AX를 동시에 하는 서비스가 없음.",
+          "use_cases": "국내 200개 병의원에 공급중. 건강검진센터 공급중",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "logistics_scm_fulfillment",
+            "healthcare_bio_medical",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -17869,13 +18311,20 @@
       "summary": "디지털 헬스케어 의료기기 소프트웨어를 제조·판매하고 의료 분야 유통 사업을 수행한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "agent_builder_framework",
+        "domain_specific_agent_service",
+        "ai_trust_security",
         "other_technology"
       ],
       "business_domains": [
-        "healthcare_bio_medical"
+        "logistics_scm_fulfillment",
+        "healthcare_bio_medical",
+        "public_safety_defense"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -19417,10 +19866,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://openlabs.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000159",
+          "name": "nuvida (누비다)",
+          "description": "폐쇄망에서 AI-DLC를 위한 개발자동화 솔루션 /  폐쇄망에서 AI 개발을 위한 개발팀이  주 타깃 고객",
+          "core_technology": "오픈 웨이트 모델을 개발 전용으로 자체 튜닝하고 자체 엔진을 더해 성능을 끌어올림.\n때문에 외부 연결 없이도 대규모 설계부터 개발, 빌드.배포까지 개발 전과정을 수행.\n멀티에이전트 기술로 적은 인력으로도 중견 규모 이상의 개발을 일괄 수행.",
+          "target_market": "금융권, 공공 내 개발 수행조직 / SI 수행사",
+          "competitors": "AWS Kiro",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 폐쇄망 지원 여부",
+          "differentiation": "1.  유사 서비스인 Kiro는 SDD 기반의 AI-DLC 와 방향은 같으나 반드시 클라우드 연결이 필요하지만 자사의 nuvida는 폐쇄망에서 가능하며 자체 엔진이라 별도의 토큰 비용이 발생되지 않습니다.(Back-end)\n2.  기업별 표준에 맞게 MCP/RAG 연동이 가능 합니다.\n3. 노후된 시스템의 경우 소스만 있어도 기능 명세로 복원해  신규 전환 개발이 가능합니다.",
+          "use_cases": "스탯앤코의 '독파민'(독서 커뮤니티 앱) 개발 진행\n신협 ISP 프로젝트 분석 및 개발 착수, 금융권 D그룹 IT 수행사 PoC 진행, 금융권 M사 Java to Java 전환 개발을 위한 소스 분석, 금융권 H사 C to Java 전환 개발을 위한 소스 분석  등",
+          "technology_domains": [
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "finance_insurance_fintech",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -19489,13 +19963,19 @@
       "summary": "기업의 소프트웨어 개발 과정을 자동화하는 에이전틱 AI 솔루션을 개발한다.",
       "summary_source": "nia_registration",
       "technology_domains": [
+        "agent_builder_framework",
         "domain_specific_agent_service"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "finance_insurance_fintech",
+        "public_safety_defense",
         "developer_tools_it_infrastructure"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -20485,10 +20965,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://willog.io",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000143",
+          "name": "윌로그 비전(Willog Vision): AIoT 기반 통합 공급망 인텔리전스 솔루션",
+          "description": "기록(Willog Safe): 화물과 창고에 붙인 자체 AIoT 디바이스가 위치, 구역별 온·습도, 충격 강도·빈도, 기울기, 조도를 실시간으로 수집\n대응(Control Tower): 창고·차량·국제운송을 실시간으로 관제하고, 기준을 벗어나면 담당자에게 바로 알리며 조치 이력을 공유\n증명(Intelligence): 화물 손상, 운행 최적화, 공간 환경을 진단하고, 수정할 수 없는 데이터로 감사관과 보험사가 인정하는 규격 리포트를 자동 생성\n보상(Insurance): 미리 합의한 조건이 충족되면 별도 심사 없이 보험금이 지급되는 물류 특화 보험\n타깃 고객: 온도와 충격에 민감한 고부가 화물을 다루는 화주와 물류기업. 바이오·제약, 신선식품, 반도체, 디스플레이, 케미컬 분야와 자동차 부품, 국방 군수 물류",
+          "core_technology": "위변조 방지 데이터 수집: QR 기반 확인 방식에 BLE·LTE 통신을 결합한 자체 센서로, 데이터가 생성될 때부터 저장·활용될 때까지 끊김 없이 관리\n창고부터 육·해·공까지 단일 데이터 체계: 운송 중인 화물만 보는 기존 방식과 달리, 리스크가 시작되는 창고 단계부터 육상·해상·항공 운송까지 하나의 데이터로 연결\n물류 특화 예측형 AI: 손실률을 미리 예측해 물량을 조정하고, 반복적으로 손상이 나는 구간을 찾아 포장이나 파트너사 교체로 이어지게 함",
+          "target_market": "국내: 제약·바이오, 이커머스 풀필먼트, 3PL·포워딩, 자동차 부품 물류, 국방 군수(육군·해군) 해외: 미국·싱가포르·일본 법인을 거점으로 한 북미·아시아 시장, 인도네시아콜드체인협회(ICCA)와 맺은 파트너십을 바탕으로 한 동남아 콜드체인 시장",
+          "competitors": "Tive(미국), Controlant(아이슬란드)",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "해외 경쟁 솔루션은 트래커와 관제 소프트웨어가 중심입니다. 윌로그는 디바이스, 관제, AI 분석, 물류보험까지 수직계열화해서 이상을 감지하는 데서 그치지 않고 대응·증명·보상까지 하나의 데이터로 자동 처리합니다. 이 구조로 200여 개 글로벌 엔터프라이즈 고객사를 확보했고, 5년 연속 고객 이탈률 0%를 유지하고 있습니다.",
+          "use_cases": "현대글로비스: 부산항에서 미국 앨라배마 공장까지 약 1.3만 km(해상 9,700km, 육상 3,400km)를 오가는 KD 부품 컨테이너에 센서를 부착해 운송 품질을 관리하는 1년 프로젝트를 2026년 시작\n국방: 2025년 육군종합보급창과 MOU 체결, 파병 물자 수송 체계에 솔루션 실적용, 2026년 12월 해군 군수 현장으로 협력 확대\n실적: 종근당, 삼성SDS, CJ대한통운, 쿠팡 등 200여 개 엔터프라이즈 고객사, 신규 고객 전년 대비 7배 증가, 2025 벤처창업진흥유공 대통령 표창, 2026년 5월 시리즈 B-2 투자 유치",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "logistics_scm_fulfillment",
+            "healthcare_bio_medical",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -20546,13 +21051,19 @@
       },
       "summary": "AI와 사물인터넷을 활용해 공급망 운영 데이터를 분석하는 솔루션을 개발한다.",
       "summary_source": "nia_registration",
-      "technology_domains": [],
-      "business_domains": [
-        "logistics_scm_fulfillment"
+      "technology_domains": [
+        "domain_specific_agent_service"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
-      "classification_completeness": "partial",
+      "business_domains": [
+        "logistics_scm_fulfillment",
+        "healthcare_bio_medical",
+        "public_safety_defense"
+      ],
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
+      "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
       "parent_organization": null
@@ -21440,10 +21951,34 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://innopost21.com/",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000139",
+          "name": "AI READY DATA 품질",
+          "description": "공공기관",
+          "core_technology": "공공데이터 표준화, 품질, 개방,활용",
+          "target_market": "국내외 공공기관",
+          "competitors": "비투엔, 위세아이텍,",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등)",
+          "differentiation": "비용절감, 차별화서비스",
+          "use_cases": "철도 공사/공단, 산업통산자원부, 수자원공사, 통일부 등 55개 기관",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -21512,13 +22047,18 @@
       "summary": "수질오염 예측 플랫폼을 개발한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "foundation_infrastructure",
+        "agent_builder_framework",
         "other_technology"
       ],
       "business_domains": [
+        "public_safety_defense",
         "esg_carbon_environment"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -22790,10 +23330,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.enhans.ai",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000146",
+          "name": "AgentOS",
+          "description": "기업의 흩어진 데이터를 온톨로지로 연결해 AI 에이전트가 업무를 수행하게 하는 엔터프라이즈 AI 운영체제 / 제조-금융-커머스 등 전 산업군",
+          "core_technology": "AI FDE: 고객의 요구 파악부터 데이터 구조 분석, 온톨로지 설계, 업무 액션 구성, 테스트와 배포까지 연결\nCUA: 자연어 목표를 받아 화면을 관찰하고 이동, 클릭과 입력을 수행하는 에이전트",
+          "target_market": "국내외 / 대기업",
+          "competitors": "인포시즈, 솔트룩스: 온톨로지 관련 솔루션",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "AI FDE, CUA, 솔루션의 완성도",
+          "use_cases": "온톨로지(의미 계층)와 화면을 직접 조작하는 실행 모델 ACT-2를 한 플랫폼으로 제공해, API가 없는 시스템까지 자동화\n경쟁사가 문서 검색(RAG)이나 자체 LLM, 특정 도메인에 묶여 있는 것과 달리, 특정 LLM과 도메인에 종속되지 않아 한 번 구축한 온톨로지를 여러 업무로 확장",
+          "technology_domains": [
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "logistics_scm_fulfillment",
+            "finance_insurance_fintech",
+            "commerce_retail"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -22865,10 +23430,15 @@
         "agent_builder_framework"
       ],
       "business_domains": [
+        "logistics_scm_fulfillment",
+        "finance_insurance_fintech",
+        "commerce_retail",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -22884,10 +23454,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://illunex.com/",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000152",
+          "name": "EM(Effectmall)",
+          "description": "빅데이터 수집 및 처리부터 시각화, AI분석까지 통합 솔루션을 필요하는 고객",
+          "core_technology": "빅데이터 아키텍처 및 라이센싱, Graph 이론이 적용된 관계분석 시각화 솔루션, 제조 센싱데이터와 기업 내 Enterprise 데이터 AI 산업분석 엔진",
+          "target_market": "데이터 수요층",
+          "competitors": "kh coder, textom",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "EM-Solution은 관계망 분석 시장에서 차별화된 AI 기반 기능, 직관적인 UI,강력한 확장성을 제공하는 최적의 솔루션",
+          "use_cases": "의미망 및 관계망 분석 기술은 금융, 보안, 의료 등 다양한 분야로 도입이 가속화되고 있으며,\n민간 기업의 비즈니스 인텔리전스(BI) 강화와 공공기관의 데이터 기반 의사결정 지원을 위한\n핵심 도구로 활용되어 많은 영역에서 계약되어 지원중",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "finance_insurance_fintech",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "single_agent_autonomous"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -22963,13 +23558,19 @@
       "summary": "산업 데이터를 분석해 기업 가치사슬과 기술·연구개발 의사결정을 지원하는 AI 솔루션을 제공한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "foundation_infrastructure",
+        "agent_builder_framework",
         "domain_specific_agent_service"
       ],
       "business_domains": [
+        "finance_insurance_fintech",
+        "public_safety_defense",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "single_agent_autonomous"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -23625,10 +24226,33 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "http://www.gn-soft.co.kr/gns/html/index.html",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000154",
+          "name": "GN-PRIME (AI 엣지 기반 현장형 CCTV 영상분석·즉시 알림 솔루션)",
+          "description": "CCTV 영상을 현장에 설치된 GPU·NPU 엣지장비에서 직접 분석하여 흡연·음주·배회·침입·폭력 징후 등 위험행동을 탐지하고, 현장에서 바로 알림(경고 방송·담당자 통보 등)을 내보내는 영상분석 솔루션입니다. 관제센터를 거치지 않고 현장에서 즉시 대응이 이루어지며, 이벤트 이력과 통계 리포트를 함께 제공합니다. 주요 고객은 지자체, 공공기관, 학교·공원·공공시설 등 현장 안전관리가 필요한 기관입니다.",
+          "core_technology": "딥러닝 기반 객체 검출·추적과 자세 추정을 결합하여, 별도 센서 없이 CCTV 영상만으로 사람의 위험행동을 인식합니다.\n단일 프레임이 아닌 시계열 행동 분석으로 흡연·배회·폭력 징후 등 복합 행동을 정확히 판별하고 오탐을 줄입니다.\n영상분석에 최적화된 모델을 GPU·NPU 엣지장비에 탑재하여, 현장에서 분석부터 알림까지 실시간으로 처리합니다.",
+          "target_market": "국내: 지자체, 공공기관, 학교·공원·금연구역 등 현장 안전관리가 필요한 공공시설 해외: 스마트시티·공공안전 인프라를 구축 중인 동남아 등 ODA 연계 시장",
+          "competitors": "인텔리빅스, 핀텔",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "기존 제품은 관제센터에서 요원이 확인한 뒤 대응하는 구조인 반면, GN-PRIME은 현장 엣지장비에서 분석하여 그 자리에서 바로 알림을 내보내므로 대응 시간이 짧습니다.\n영상분석에 특화된 자체 모델로 흡연·음주 등 생활안전·질서 위반 행동까지 높은 정확도로 탐지합니다.\nGPU·NPU 엣지장비를 모두 지원하여 현장 여건과 예산에 맞게 구성할 수 있고, 관제센터 연계 없이도 단독 운영이 가능합니다.",
+          "use_cases": "2026년 공공기술연계 연구과제를 통해 GN-PRIME 영상분석 핵심 기술을 고도화하였으며, 현재 최종평가 단계에 있습니다.\n지역SW서비스사업화지원 사업으로 AI Edge 기반 공공 CCTV 영상분석 과제(2026~2027)를 수행 중입니다.\n서귀포시, 대전 유성구, 대전 자치경찰 등에 납품",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "physical_ai_device_control"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -23709,8 +24333,10 @@
       "business_domains": [
         "public_safety_defense"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "physical_ai_device_control"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -24520,10 +25146,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://corp.kt.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000160",
+          "name": "KT Agentic AI 서비스(마이AI,미디어 Agent) 및 개인형 AI Agent 플랫폼(KT Claw) 등",
+          "description": "KT Agentic AI 서비스 중 마이AI Agent 는 KT 고객대상으로 제공중인 마이케이티 앱에 개인별 상황에 적합한 요금제 및 상품 조합을 추천, 설계하는 AI Agent 입니다. 미디어 Agent 는 지니TV 이용고객 대상으로 고객의 시청 이력 및 선호도, 이용맥락을 분석하여 개인형 맞춤 컨텐츠 추천과 대화형 질의응답을 지원하는 Agent입니다. KT Claw는 개인형 자율 실행 AI Agent 플랫폼으로 개인 사용자의 PC 환경에서 일상과 업무 환경에서 개인 맞춤형 AI비서 및 자율 실행서비스를 활용할 수 있습니다.",
+          "core_technology": "사용자의 의도와 맥락을 이해하고, 개인별 맞춤형 서비스 제공을 지원하는 Context,Memory 기반 개인화 AI기술을 개발하고 있으며, Multi-Agent Orchestration 및 Tool, Skill연동 기술을 통해 Agent 간 협업과 자율적 작업 수행을 지원하며, 멀티 LLM-Model Routing 및 AI 가드레일으로 Agent 실행의 효율성 및 신뢰성 향상을 추진중입니다.",
+          "target_market": "국내",
+          "competitors": "국내 주요 통신사(SKT,LG유플러스) 및 Agentic AI 선도기업",
+          "core_competitiveness": "기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "통신,미디어 분야의 서비스 운영 경험과 고객 접점을 기반으로 실제 고객 서비스에 Agentic AI 기술을 적용하고 개인 맞춤형 서비스로 확장할 수 있는 역량",
+          "use_cases": "마이AI는 마이케이티 앱에 요금제, 부가서비스, 멤버십 등 14개 영역별 AI Agent 를 적용하여 고객 맞춤형 정보안내와 서비스를 지원하고 있습니다. 미디어 Agent는 지니TV 에 대화형 AI Agent 를 적용, 자연어 기반 콘텐츠 검색과 추천 및 개인화된 시청경험을 제공하고 있습니다. KT Claw는 정부의 대국민 AI확산사업인 모두의AI 와 연계하여 서비스 적용을 추진중입니다. (26.12월 공개예정)",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "media_content_entertainment",
+            "customer_service_aicc_crm"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -24640,12 +25291,15 @@
         "domain_specific_agent_service"
       ],
       "business_domains": [
+        "media_content_entertainment",
         "customer_service_aicc_crm",
         "developer_tools_it_infrastructure",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -25252,6 +25906,75 @@
       "parent_organization": null
     },
     {
+      "org_id": "ORG00330",
+      "display_name": "코리아교육그룹",
+      "official_name": "코리아교육그룹",
+      "aliases": [],
+      "org_type": "사업자",
+      "alliance_member_status": "회원사",
+      "website": "https://koreaedugroup.com/",
+      "has_products": true,
+      "classification_status": "classified",
+      "products": [
+        {
+          "product_id": "PRD000153",
+          "name": "교육서비스원격평생교육원",
+          "description": "주요기능/ 교육서비스/타깃 - 창업 예비창업자.초기창업자.공공기관.",
+          "core_technology": "창업 원격 평생교육원및",
+          "target_market": "예비창업자.초기창업자",
+          "competitors": "패스트켐퍼스.",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "원격 기업교육 창업교육 토탈교육전문브랜드",
+          "use_cases": "kdt사업및 뉴딜 다양한 오프라인 8계열 60개지점 교육기관",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "marketing_advertising_sales",
+            "commerce_retail",
+            "media_content_entertainment"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
+      "has_survey2": false,
+      "has_integrated_survey": false,
+      "ecosystem_role": "business_provider",
+      "editorial_profile": null,
+      "company_profile": {
+        "summary": null,
+        "source_type": null,
+        "source_label": null,
+        "status": "missing",
+        "company_confirmed": false,
+        "sources": [],
+        "checked_at": "2026-12-10"
+      },
+      "summary": null,
+      "summary_source": null,
+      "technology_domains": [
+        "domain_specific_agent_service"
+      ],
+      "business_domains": [
+        "marketing_advertising_sales",
+        "commerce_retail",
+        "media_content_entertainment"
+      ],
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "survey",
+      "classification_completeness": "complete",
+      "classification_applicability": "product_or_service",
+      "parent_org_id": null,
+      "parent_organization": null
+    },
+    {
       "org_id": "ORG00312",
       "display_name": "코스콤",
       "official_name": "(주)코스콤",
@@ -25259,10 +25982,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.koscom.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000161",
+          "name": "PowerBASE (AI 기반 차세대 자본시장 원장·종합증권업무 아웃소싱 플랫폼)",
+          "description": "증권사·선물사·자산운용사 등 금융투자회사의 계좌·출납·트레이딩·투자정보 등 자본시장 핵심 IT 업무 전반을 지원하는 종합 원장 아웃소싱 플랫폼. 5세대 PowerBASE 구축을 위한 AI 기반 요건 분석·C→Java 코드 전환·영향도 분석·테스트 자동화와, PowerBASE 기반 MTS 맞춤형 투자 인사이트 및 AI 기반 이상금융거래탐지(FDS) 기능을 결합해 제공.",
+          "core_technology": "① 자본시장 원장·주문·매매 체결을 무장애·초저지연으로 처리하는 금융 IT 핵심 인프라 및 재해복구(DR) 기술 ② LLM 기반 데이터 구조·업무 규칙 분석, 코드 영향도 분석 자동화 및 레거시 C 코드의 Java 전환·테스트 자동화 기술 ③ 금융권 망분리·폐쇄망 전용 GPU 환경에서 동작하는 자체 AI 모델과 업무 지식화 파이프라인",
+          "target_market": "국내 증권사·선물사·자산운용사·은행·보험사 및 해외 진출 금융투자회사(B2B 자본시장 IT 시장)",
+          "competitors": "삼성SDS, LG CNS 등 금융 IT·AX 솔루션 사업자",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "1977년부터 대한민국 자본시장 IT 인프라를 전담해 온 도메인 노하우와 다수 증권사가 공동 이용하는 PowerBASE 원장 레퍼런스를 보유. 범용 AI 솔루션과 달리 실제 금융 원장·FDS·MTS와 직접 결합해 개발 생산성과 운영 효율, 보안성을 동시에 높이는 실전형 금융 AX를 구현.",
+          "use_cases": "다수 국내외 증권사·금융투자회사가 PowerBASE를 통해 핵심 원장 및 트레이딩 업무를 운영 중이며, PowerBASE 이용 증권사 대상 AI 활용 차세대 FDS 고도화(2025년 3월 가동)를 완료. 현재 5세대 PowerBASE 개발 전 과정에 AI를 적용해 개발 생산성 약 30% 향상을 확인했으며, 전사 AX 추진단을 통해 사내 업무 지식화·보안관제 AI 등으로 적용 범위를 확대 중.",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "finance_insurance_fintech",
+            "developer_tools_it_infrastructure"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -25338,13 +26086,17 @@
       "summary": "금융권 폐쇄망에서 AI 에이전트를 개발·운영할 수 있는 기반을 구축하고, 사내 업무에 에이전트를 적용하는 실증을 진행했다.",
       "summary_source": "nia_registration",
       "technology_domains": [
-        "foundation_infrastructure"
+        "foundation_infrastructure",
+        "domain_specific_agent_service"
       ],
       "business_domains": [
-        "finance_insurance_fintech"
+        "finance_insurance_fintech",
+        "developer_tools_it_infrastructure"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -25463,10 +26215,37 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.cudo.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000150",
+          "name": "CUVIA",
+          "description": "CUVIA는 AI Agent 기반의 지능형 도시 운영(AI CITY) 플랫폼입니다. CCTV 영상, IoT·센서, 환경, 교통 데이터를 하나로 모아 분석합니다. 기존 관제처럼 이벤트를 탐지하고 알람을 띄우는 데서 끝나지 않고, 상황을 해석하고 예측해 대응 판단까지 돕습니다.\n자연어로 묻기만 하면 데이터 분석, 상황 요약, 보고서를 만들어 줍니다.\n실종자 찾기: 인상착의와 발생 시간·장소를 넣으면 관련 CCTV 영상을 찾고 이동 경로를 추적합니다.\n사회 재난(범죄·폭력, 군중 위험)과 자연 재난(화재·침수, 환경 이상)을 감지하고 대응합니다.\n타깃 고객은 지자체 CCTV 통합관제센터, 공공기관, 국방·공항·도로 운영기관, 산업 현장 보안·안전 담당 조직입니다.",
+          "core_technology": "VLM 기반 단순 객체 인식을 넘어 영상의 흐름과 의미를 이해하고, 객체 이동 경로 추적과 유사 상황 기반의 발생 가능성 예측을 수행합니다\n도메인 특화 AI Agent가 자연어 질의를 받아 분석, 요약, 보고서 생성까지 자동으로 수행하고 관제요원의 의사결정을 지원합니다.",
+          "target_market": "국내: 지자체 스마트시티·CCTV 통합관제센터, 재난안전·물리보안 공공 시장, 국방, 항공·공항, 도로·교통, BIM 기반 시설 관리 해외: 스마트시티를 구축하는 동남아 등 신흥국 정부·지자체의 도시 안전 관제 시장",
+          "competitors": "이노뎁, 인텔리빅스",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "기존 지능형 CCTV는 이벤트를 탐지해 알람을 띄우는 데서 끝납니다. CUVIA는 VLM으로 영상의 맥락을 이해하고 데이터 간 관계를 해석해, 상황 예측과 대응 판단까지 지원하는 '통합 Agent형 도시 관제' 플랫폼입니다.",
+          "use_cases": "부천시 도시통합관제",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "domain_specific_agent_service",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "logistics_scm_fulfillment",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -25552,14 +26331,20 @@
       "summary": "지능형 CCTV와 AI 관제로 생활방범·재난안전·국방 현장의 예방·대응을 지원한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
-        "domain_specific_agent_service"
+        "foundation_infrastructure",
+        "domain_specific_agent_service",
+        "ai_trust_security"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "logistics_scm_fulfillment",
         "healthcare_bio_medical",
         "public_safety_defense"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -25872,10 +26657,35 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.cubig.ai",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000163",
+          "name": "Syntitan (AI-ready data platform)",
+          "description": "Syntitan은 기업이 가진 데이터를 특정 AI 업무에 쓸 수 있도록 준비하고, 그 결과를 현업에 써도 될지 같은 기준으로 판단하도록 돕는 AI-ready data platform입니다. 원본 데이터는 그대로 두고 업무(Use Case)별로 데이터를 보완하며, 준비·검증 결과를 버전으로 남겨 조건이 바뀌면 필요한 부분을 다시 점검할 수 있게 합니다. 데이터 상태 진단(Ready for Raw Data), 모델 업무 기준 준비 전후 비교(Ready for Model), 업무 자료 기반 에이전트 Task·Case 구성(Ready for Agent) 기능을 제공합니다. 주요 고객은 데이터를 보유하고 있지만 AI 업무에 바로 쓰지 못하는 공공기관, 금융사, 제조 기업입니다.",
+          "core_technology": "데이터 상태를 사용성·무결성·맥락성·일관성·재현성·추적성의 여섯 관점에서 진단하고, 부족한 사례와 편중된 분포를 보완해 특정 AI 업무에 맞춥니다. 준비 전후 결과를 같은 평가 조건에서 비교하고, 그 기준과 결과를 버전으로 남겨 다시 쓸 수 있게 합니다. 업무 자료에서 에이전트가 수행할 Task와 Case를 만들고 현업이 검토하는 흐름도 함께 제공합니다.",
+          "target_market": "국내 공공기관, 교육기관, 금융권, 제조 기업 중심",
+          "competitors": "특정 업체보다는 기존 데이터 관리·데이터 품질 도구가 유사 영역입니다. (Syntitan은 이를 대체하지 않고 AI 업무 기준으로 데이터를 준비합니다)",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "기존 데이터 플랫폼은 데이터를 모으고 관리하는 데 초점을 둡니다. Syntitan은 특정 AI 업무를 기준으로 데이터를 준비하고, 결과를 현업에 써도 될지 판단할 근거를 버전으로 남깁니다. 기존 데이터 플랫폼을 바꾸지 않고 그 위에서 AI 업무용 데이터를 준비할 수 있어 도입 부담이 적습니다.",
+          "use_cases": "충남도립대학교, 제주국제자유도시개발센터(JDC), 한국환경공단 등 교육·공공기관과 Syntitan 기반 사업을 진행했습니다. 각 기관이 보유한 데이터를 특정 AI 업무에 맞게 준비하고, 준비 결과를 같은 기준으로 검증하는 데 Syntitan을 활용했습니다.",
+          "technology_domains": [
+            "agent_builder_framework"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "finance_insurance_fintech",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "not_applicable"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -25971,14 +26781,20 @@
       "summary_source": "editorial_research",
       "technology_domains": [
         "foundation_infrastructure",
+        "agent_builder_framework",
         "ai_trust_security"
       ],
       "business_domains": [
+        "manufacturing_smart_factory",
+        "finance_insurance_fintech",
+        "public_safety_defense",
         "developer_tools_it_infrastructure",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "not_applicable"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -26172,10 +26988,37 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "http://www.cloai.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000148",
+          "name": "LLM기반 안전 도우미",
+          "description": "AI 산업안전 관리, 대화형 규정 및 매뉴얼 문의 답변 등의 기능을 수행하는 도우미 서비스",
+          "core_technology": "AI 비전 모델과 LLM기능을 병합한 현장 안전 모니터링 및 알림 기능, LLM기반 대화형 안전 규정 및 매뉴얼 지식 제공 서비스",
+          "target_market": "국내외 기관 및 산업체",
+          "competitors": "없음",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "AI Vision모델과 LLM모델이 협업하여 고성능의 서비스 제공",
+          "use_cases": "세방 광양항만, 두산전자 건설현장 등",
+          "technology_domains": [
+            "foundation_infrastructure",
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "logistics_scm_fulfillment",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -26262,14 +27105,19 @@
       "summary": "AI 영상분석으로 산업 안전관제를 지원하고 LLM 대화·클라우드 구축 서비스를 제공한다.",
       "summary_source": "editorial_research",
       "technology_domains": [
+        "foundation_infrastructure",
+        "agent_builder_framework",
         "domain_specific_agent_service"
       ],
       "business_domains": [
         "manufacturing_smart_factory",
+        "logistics_scm_fulfillment",
         "public_safety_defense"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -27956,10 +28804,36 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.public-id.co.kr",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000142",
+          "name": "보임(BOIM, boim.io) — AI 에이전트가 읽는 한국 업체 정보 통로(MCP 서버)",
+          "description": "보임은 ㈜퍼블릭아이디가 운영하는, AI 에이전트와 봇이 날마다 들르는 한국 업체 정보 통로입니다. 사람은 웹에서 지역·업종·상호로 업체와 공공기관 입찰 공고를 찾고, ChatGPT·클로드 같은 AI 에이전트는 MCP 주소(https://boim.io/api/mcp, 읽기 전용·인증 없음) 하나로 같은 데이터를 바로 읽어 갑니다. 전국 전 업종 업체 약 275만 곳, 공공 조달 실적 업체 카드 약 7.7만 곳, 전국 전통시장 약 1,400곳(장날·점포·주차·화장실), 진행 중 공공기관 입찰 공고 약 1.5만 건을 담고 있습니다.\n타깃 고객: ① 한국 업체를 찾아 주는 AI 에이전트와 그 개발사 ② AI에게 우리 가게·회사를 알리고 싶은 소상공인·중소기업(무료 등록) ③ 공공기관 입찰 공고를 찾는 기업(무료 맞춤 알림).",
+          "core_technology": "① 공공데이터(소상공인시장진흥공단 상가정보·전통시장 표준데이터, 조달청 조달 실적, 나라장터 등 공공기관 입찰 공고)를 매일 모아 업체 하나를 출처가 붙은 구조화 카드(JSON·AI용 요약)로 정리합니다.\n② MCP 서버(업체·동네 가게·조달 업체·입찰 공고·업종 목록 도구)와 A2A·llms.txt로, AI 에이전트가 사람용 화면을 거치지 않고 바로 읽게 합니다.\n③ AI 준비도 점수(100점)로 업체 정보가 AI에 읽히기 좋은지 재고, 로봇 방문 기록으로 어떤 AI가 업체 카드를 읽어 갔는지 등록 업체에 알려 줍니다.",
+          "target_market": "국내: MCP로 한국 업체 정보를 쓰려는 AI 에이전트·AI 서비스 개발사, AI 답변에 우리 업체 정보가 바르게 읽히길 바라는 소상공인·중소기업, 공공 조달에 참여하는 기업. 해외: 한국 업체 정보가 필요한 AI 에이전트(같은 MCP 주소로 연결).",
+          "competitors": "포털 지도·업체 검색 서비스, 기업정보 데이터베이스 서비스(특정 회사 이름 대신 분야로 적습니다)",
+          "core_competitiveness": "가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "처음부터 AI 에이전트가 읽기 좋게 만든 업체 정보입니다. MCP 주소 하나(인증 없음)로 연결하면 업체·전통시장·입찰 공고를 바로 쓸 수 있고, 순위·광고 없이 공공 출처와 업체가 직접 등록한 정보만 출처와 함께 보여 줍니다. 찾기, 업체 등록, 입찰 알림은 지금 모두 무료입니다.",
+          "use_cases": "10월 2일부터 AI·검색엔진 로봇이 보임에 다녀간 횟수는 약 2,539만 회이고, Anthropic·OpenAI·구글·마이크로소프트·네이버 등 AI·검색 26곳의 로봇이 다녀갔으며 업체 정보 약 3,179만 건을 건넸습니다.\nClaude 커넥터 디렉터리, 공식 MCP 레지스트리, 카카오 PlayMCP 등 22곳에 등재돼 있고, AAIA AI 에이전트 마켓플레이스 입점을 준비하고 있습니다.\n무료 등록 업체에는 AI가 우리 업체 카드를 읽어 간 기록을 메일로 알려 줍니다. (AI 답 노출은 보장하지 않습니다)",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "marketing_advertising_sales",
+            "commerce_retail",
+            "public_safety_defense"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "not_applicable"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -28037,14 +28911,19 @@
       "summary": "기업 정보와 공공 입찰 공고를 조회할 수 있는 공개 디렉터리 ‘보임’을 운영한다. AI 에이전트용 조회 기능과 기업 맞춤형 업무 시스템 ‘우리회사OS’를 제공한다.",
       "summary_source": "nia_registration",
       "technology_domains": [
-        "agent_builder_framework"
+        "agent_builder_framework",
+        "domain_specific_agent_service"
       ],
       "business_domains": [
+        "marketing_advertising_sales",
+        "commerce_retail",
         "public_safety_defense",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "not_applicable"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -28060,10 +28939,36 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.personalai.so",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000145",
+          "name": "마이디(my:D)",
+          "description": "마이데이터",
+          "core_technology": "블록체인 기반 온디바이스 마이데이터",
+          "target_market": "결합데이터를 활용하는 금융, 의료 및 민간 마이데이터 수요 기업/기관",
+          "competitors": "Gener8",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "마이데이터 관련 타사 제품 및 플랫폼 대비, 개인정보보호 관련 컴플라이언스 측면에서 구조적으로 우수함.",
+          "use_cases": "공공마이데이터(경기똑D, 장병e음), 금융 마이데이터 실증(NH농협6개 금융계열사), 의료 마이데이터(단말기반3종 결합 마이데이터 플랫폼)",
+          "technology_domains": [
+            "domain_specific_agent_service",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "healthcare_bio_medical",
+            "finance_insurance_fintech",
+            "commerce_retail"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "not_applicable"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -28150,13 +29055,19 @@
       "summary_source": "editorial_research",
       "technology_domains": [
         "foundation_infrastructure",
-        "domain_specific_agent_service"
+        "domain_specific_agent_service",
+        "ai_trust_security"
       ],
       "business_domains": [
+        "healthcare_bio_medical",
+        "finance_insurance_fintech",
+        "commerce_retail",
         "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "not_applicable"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -31084,10 +31995,36 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "https://www.hansolpns.com",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000164",
+          "name": "AI Atlas",
+          "description": "AX를 위한 Agent platform / 전직군",
+          "core_technology": "다중 에이전트를 코드없이 제작/관리/통합, MCP등 외부시스템과의 연계",
+          "target_market": "국내외 사무업무 관련 모든 직군 + 제조업(MES, ESH등)에서 쓰이는 시스템 외에 다양한 제품군들과의 통합",
+          "competitors": "Mistral studio",
+          "core_competitiveness": "기능 및 사용 편의성 (차별화된 기능, UI/UX 등), 시장 선점 및 레퍼런스 (풍부한 데이터, 다수 고객 확보 등)",
+          "differentiation": "코드를 따로 작성하거나 복잡한 워크플로우 제작없이 요구사항과 데이터 연결만 해놓으면 손쉽게 에이전트를 제작/관리/공유/이용가능",
+          "use_cases": "한솔그룹 전사 이용",
+          "technology_domains": [
+            "agent_builder_framework",
+            "ai_trust_security"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "developer_tools_it_infrastructure",
+            "general_enterprise"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "assistant_process_automation"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -31163,13 +32100,19 @@
       "summary": "I’MFACTO AI Atlas: 조직의 문서·시스템·데이터를 연결해 업무 안내와 설명을 지원하는 AI 플랫폼.",
       "summary_source": "editorial_research",
       "technology_domains": [
-        "domain_specific_agent_service"
+        "agent_builder_framework",
+        "domain_specific_agent_service",
+        "ai_trust_security"
       ],
       "business_domains": [
-        "manufacturing_smart_factory"
+        "manufacturing_smart_factory",
+        "developer_tools_it_infrastructure",
+        "general_enterprise"
       ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
+      "operating_models": [
+        "assistant_process_automation"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -31824,10 +32767,33 @@
       "org_type": "사업자",
       "alliance_member_status": "회원사",
       "website": "http://hits.ai",
-      "has_products": false,
+      "has_products": true,
       "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
+      "products": [
+        {
+          "product_id": "PRD000156",
+          "name": "(국문/영문) 하이퍼랩 / HyperLab",
+          "description": "AI 기반 분자 구조·상호작용 예측과 지식그래프 기반 Agentic AI를 통합한 바이오 연구 플랫폼. 핵심 타깃 고객은 제약사와 연구소",
+          "core_technology": "(1) AI 기반 분자 구조·상호작용 예측 기술 (:물리법칙과 딥러닝을 결합한 PIGNet 및 바이오 특화 파운데이션 모델 K-Fold를 활용한 생체분자 구조·결합 예측) 및 (2) 지식그래프 기반 Agentic AI 기술 (: Knowledge Graph와 AI 에이전트를 결합해 문헌 탐색·과학적 추론·분자 설계 및 분석 워크플로우 자동화)",
+          "target_market": "국내외 제약사 및 연구소 외, 학교/병원. 단백질 구조로 맛/화장품/건기식/비료/사료 등을 연구 및 제조하는 회사",
+          "competitors": "Recursion, Anthropic",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 가격 경쟁력 (도입 비용 절감, 가성비 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "Recursion이 자체·공동 신약 파이프라인 개발에, Claude Science가 범과학 연구 지원에 집중하는 반면, 히츠는 바이오 특화 AI 모델(K-Fold·PIGNet), HyperKG 및 검증된 연구 워크플로우를 통합한 플랫폼과 고객 맞춤형 공급 역량으로 차별화합니다.",
+          "use_cases": "국내외 주요 제약사(GC녹십자, SK케미칼 등) 및 암센터(한국은 국립암센터, 미국은 MD앤더슨 등), 학교(코펜하겐 대학교, 고려대, 연세대 등)에서 유료 사용 중",
+          "technology_domains": [
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "healthcare_bio_medical"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
       "has_survey2": false,
       "has_integrated_survey": false,
       "ecosystem_role": "business_provider",
@@ -31901,8 +32867,10 @@
       "business_domains": [
         "healthcare_bio_medical"
       ],
-      "operating_models": [],
-      "classification_source": "nia_registration",
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -31967,6 +32935,12 @@
       "profile_id": "EPR-ORG00306"
     },
     {
+      "entry_id": "product:PRD000140",
+      "entry_type": "product",
+      "org_id": "ORG00121",
+      "product_id": "PRD000140"
+    },
+    {
       "entry_id": "organization:ORG00121",
       "entry_type": "organization_profile",
       "org_id": "ORG00121",
@@ -31997,6 +32971,12 @@
       "product_id": "PRD000087"
     },
     {
+      "entry_id": "product:PRD000158",
+      "entry_type": "product",
+      "org_id": "ORG00028",
+      "product_id": "PRD000158"
+    },
+    {
       "entry_id": "organization:ORG00028",
       "entry_type": "organization_profile",
       "org_id": "ORG00028",
@@ -32007,6 +32987,12 @@
       "entry_type": "product",
       "org_id": "ORG00235",
       "product_id": "PRD000046"
+    },
+    {
+      "entry_id": "product:PRD000166",
+      "entry_type": "product",
+      "org_id": "ORG00274",
+      "product_id": "PRD000166"
     },
     {
       "entry_id": "organization:ORG00274",
@@ -32117,6 +33103,12 @@
       "profile_id": "EPR-ORG00279"
     },
     {
+      "entry_id": "product:PRD000147",
+      "entry_type": "product",
+      "org_id": "ORG00322",
+      "product_id": "PRD000147"
+    },
+    {
       "entry_id": "organization:ORG00322",
       "entry_type": "organization_profile",
       "org_id": "ORG00322",
@@ -32175,6 +33167,12 @@
       "entry_type": "product",
       "org_id": "ORG00267",
       "product_id": "PRD000074"
+    },
+    {
+      "entry_id": "product:PRD000162",
+      "entry_type": "product",
+      "org_id": "ORG00083",
+      "product_id": "PRD000162"
     },
     {
       "entry_id": "organization:ORG00083",
@@ -32363,6 +33361,12 @@
       "product_id": "PRD000099"
     },
     {
+      "entry_id": "product:PRD000167",
+      "entry_type": "product",
+      "org_id": "ORG00314",
+      "product_id": "PRD000167"
+    },
+    {
       "entry_id": "organization:ORG00314",
       "entry_type": "organization_profile",
       "org_id": "ORG00314",
@@ -32385,6 +33389,18 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00094",
       "profile_id": "EPR-ORG00094"
+    },
+    {
+      "entry_id": "product:PRD000149",
+      "entry_type": "product",
+      "org_id": "ORG00115",
+      "product_id": "PRD000149"
+    },
+    {
+      "entry_id": "product:PRD000141",
+      "entry_type": "product",
+      "org_id": "ORG00115",
+      "product_id": "PRD000141"
     },
     {
       "entry_id": "organization:ORG00115",
@@ -32471,6 +33487,12 @@
       "product_id": "PRD000011"
     },
     {
+      "entry_id": "product:PRD000157",
+      "entry_type": "product",
+      "org_id": "ORG00026",
+      "product_id": "PRD000157"
+    },
+    {
       "entry_id": "organization:ORG00026",
       "entry_type": "organization_profile",
       "org_id": "ORG00026",
@@ -32499,6 +33521,12 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00013",
       "profile_id": "EPR-ORG00013"
+    },
+    {
+      "entry_id": "product:PRD000151",
+      "entry_type": "product",
+      "org_id": "ORG00101",
+      "product_id": "PRD000151"
     },
     {
       "entry_id": "organization:ORG00101",
@@ -32589,6 +33617,12 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00034",
       "profile_id": "EPR-ORG00034"
+    },
+    {
+      "entry_id": "product:PRD000155",
+      "entry_type": "product",
+      "org_id": "ORG00331",
+      "product_id": "PRD000155"
     },
     {
       "entry_id": "product:PRD000036",
@@ -32775,6 +33809,12 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00275",
       "profile_id": "EPR-ORG00275"
+    },
+    {
+      "entry_id": "product:PRD000165",
+      "entry_type": "product",
+      "org_id": "ORG00134",
+      "product_id": "PRD000165"
     },
     {
       "entry_id": "organization:ORG00134",
@@ -33059,10 +34099,22 @@
       "product_id": "PRD000023"
     },
     {
+      "entry_id": "product:PRD000144",
+      "entry_type": "product",
+      "org_id": "ORG00061",
+      "product_id": "PRD000144"
+    },
+    {
       "entry_id": "organization:ORG00061",
       "entry_type": "organization_profile",
       "org_id": "ORG00061",
       "profile_id": "EPR-ORG00061"
+    },
+    {
+      "entry_id": "product:PRD000138",
+      "entry_type": "product",
+      "org_id": "ORG00095",
+      "product_id": "PRD000138"
     },
     {
       "entry_id": "organization:ORG00095",
@@ -33161,6 +34213,12 @@
       "profile_id": "EPR-ORG00154"
     },
     {
+      "entry_id": "product:PRD000159",
+      "entry_type": "product",
+      "org_id": "ORG00301",
+      "product_id": "PRD000159"
+    },
+    {
       "entry_id": "organization:ORG00301",
       "entry_type": "organization_profile",
       "org_id": "ORG00301",
@@ -33233,6 +34291,12 @@
       "product_id": "PRD000090"
     },
     {
+      "entry_id": "product:PRD000143",
+      "entry_type": "product",
+      "org_id": "ORG00299",
+      "product_id": "PRD000143"
+    },
+    {
       "entry_id": "organization:ORG00299",
       "entry_type": "organization_profile",
       "org_id": "ORG00299",
@@ -33291,6 +34355,12 @@
       "entry_type": "product",
       "org_id": "ORG00238",
       "product_id": "PRD000118"
+    },
+    {
+      "entry_id": "product:PRD000139",
+      "entry_type": "product",
+      "org_id": "ORG00117",
+      "product_id": "PRD000139"
     },
     {
       "entry_id": "organization:ORG00117",
@@ -33383,10 +34453,22 @@
       "product_id": "PRD000015"
     },
     {
+      "entry_id": "product:PRD000146",
+      "entry_type": "product",
+      "org_id": "ORG00298",
+      "product_id": "PRD000146"
+    },
+    {
       "entry_id": "organization:ORG00298",
       "entry_type": "organization_profile",
       "org_id": "ORG00298",
       "profile_id": "EPR-ORG00298"
+    },
+    {
+      "entry_id": "product:PRD000152",
+      "entry_type": "product",
+      "org_id": "ORG00234",
+      "product_id": "PRD000152"
     },
     {
       "entry_id": "organization:ORG00234",
@@ -33443,6 +34525,12 @@
       "profile_id": "EPR-ORG00311"
     },
     {
+      "entry_id": "product:PRD000154",
+      "entry_type": "product",
+      "org_id": "ORG00204",
+      "product_id": "PRD000154"
+    },
+    {
       "entry_id": "organization:ORG00204",
       "entry_type": "organization_profile",
       "org_id": "ORG00204",
@@ -33497,6 +34585,12 @@
       "product_id": "PRD000061"
     },
     {
+      "entry_id": "product:PRD000160",
+      "entry_type": "product",
+      "org_id": "ORG00210",
+      "product_id": "PRD000160"
+    },
+    {
       "entry_id": "organization:ORG00210",
       "entry_type": "organization_profile",
       "org_id": "ORG00210",
@@ -33539,6 +34633,18 @@
       "profile_id": "EPR-ORG00185"
     },
     {
+      "entry_id": "product:PRD000153",
+      "entry_type": "product",
+      "org_id": "ORG00330",
+      "product_id": "PRD000153"
+    },
+    {
+      "entry_id": "product:PRD000161",
+      "entry_type": "product",
+      "org_id": "ORG00312",
+      "product_id": "PRD000161"
+    },
+    {
       "entry_id": "organization:ORG00312",
       "entry_type": "organization_profile",
       "org_id": "ORG00312",
@@ -33549,6 +34655,12 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00029",
       "profile_id": "EPR-ORG00029"
+    },
+    {
+      "entry_id": "product:PRD000150",
+      "entry_type": "product",
+      "org_id": "ORG00226",
+      "product_id": "PRD000150"
     },
     {
       "entry_id": "organization:ORG00226",
@@ -33575,6 +34687,12 @@
       "product_id": "PRD000033"
     },
     {
+      "entry_id": "product:PRD000163",
+      "entry_type": "product",
+      "org_id": "ORG00265",
+      "product_id": "PRD000163"
+    },
+    {
       "entry_id": "organization:ORG00265",
       "entry_type": "organization_profile",
       "org_id": "ORG00265",
@@ -33591,6 +34709,12 @@
       "entry_type": "product",
       "org_id": "ORG00076",
       "product_id": "PRD000012"
+    },
+    {
+      "entry_id": "product:PRD000148",
+      "entry_type": "product",
+      "org_id": "ORG00140",
+      "product_id": "PRD000148"
     },
     {
       "entry_id": "organization:ORG00140",
@@ -33701,10 +34825,22 @@
       "product_id": "PRD000062"
     },
     {
+      "entry_id": "product:PRD000142",
+      "entry_type": "product",
+      "org_id": "ORG00323",
+      "product_id": "PRD000142"
+    },
+    {
       "entry_id": "organization:ORG00323",
       "entry_type": "organization_profile",
       "org_id": "ORG00323",
       "profile_id": "EPR-ORG00323"
+    },
+    {
+      "entry_id": "product:PRD000145",
+      "entry_type": "product",
+      "org_id": "ORG00060",
+      "product_id": "PRD000145"
     },
     {
       "entry_id": "organization:ORG00060",
@@ -33899,6 +35035,12 @@
       "profile_id": "EPR-ORG00200"
     },
     {
+      "entry_id": "product:PRD000164",
+      "entry_type": "product",
+      "org_id": "ORG00259",
+      "product_id": "PRD000164"
+    },
+    {
       "entry_id": "organization:ORG00259",
       "entry_type": "organization_profile",
       "org_id": "ORG00259",
@@ -33939,6 +35081,12 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00277",
       "profile_id": "EPR-ORG00277"
+    },
+    {
+      "entry_id": "product:PRD000156",
+      "entry_type": "product",
+      "org_id": "ORG00304",
+      "product_id": "PRD000156"
     },
     {
       "entry_id": "organization:ORG00304",
