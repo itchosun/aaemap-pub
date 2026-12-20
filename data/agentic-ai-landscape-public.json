@@ -1,24 +1,24 @@
 {
   "meta": {
     "schema_version": "1.4",
-    "generated_at": "2026-12-13T22:44:31+09:00",
+    "generated_at": "2026-12-20T20:27:01+09:00",
     "total_organizations": 330,
-    "total_products": 173,
+    "total_products": 174,
     "classified_organizations": 325,
     "unclassified_organizations": 5,
     "source_database_schema": "v9+organization_profiles/1.3",
-    "source_database_sha256": "e4ea4707e1c587b6b352acd512052f552988baa5ee4cfafc3d2dff3308e3e377",
+    "source_database_sha256": "e385488b5d4d4460028476cdc9b9842beb826086c5069fbeb200eeebebfa97c4",
     "total_source_organizations": 331,
     "relationship_only_organizations": 1,
     "total_company_introductions": 324,
     "missing_company_introductions": 6,
     "total_editorial_profiles": 170,
     "total_nia_registration_profiles": 31,
-    "total_display_entries": 374,
+    "total_display_entries": 375,
     "unclassified_business_organizations": 1,
     "integrated_survey_organizations": 2,
     "integrated_survey_responses": 2,
-    "survey1_organizations": 160,
+    "survey1_organizations": 161,
     "survey2_organizations": 38
   },
   "taxonomies": {
@@ -19825,127 +19825,6 @@
       "parent_organization": null
     },
     {
-      "org_id": "ORG00025",
-      "display_name": "오픈네트웍시스템",
-      "official_name": "오픈네트웍시스템",
-      "aliases": [
-        "(주)오픈네트웍시스템"
-      ],
-      "org_type": "사업자",
-      "alliance_member_status": "회원사",
-      "website": "https://open-network.co.kr/",
-      "has_products": false,
-      "classification_status": "classified",
-      "products": [],
-      "has_survey1": false,
-      "has_survey2": false,
-      "has_integrated_survey": false,
-      "ecosystem_role": "business_provider",
-      "editorial_profile": {
-        "profile_id": "EPR-ORG00025",
-        "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
-        "registration_summary": "LLMOps 플랫폼과 ONS AX Foundry 서비스를 제공한다.",
-        "source_type": "editorial_research",
-        "company_confirmed": false,
-        "technology_domains": [
-          "foundation_infrastructure",
-          "agent_builder_framework"
-        ],
-        "business_domains": [
-          "developer_tools_it_infrastructure",
-          "general_enterprise"
-        ],
-        "operating_models": [],
-        "sources": [
-          {
-            "source_id": "EPR-ORG00025-S01",
-            "source_type": "official",
-            "label": "공식 자료",
-            "url": "https://open-network.co.kr/",
-            "checked_at": "2026-10-16"
-          },
-          {
-            "source_id": "EPR-ORG00025-S02",
-            "source_type": "association_registration_seed",
-            "label": "최초 회원사 등록자료",
-            "url": null,
-            "checked_at": "2026-10-16"
-          }
-        ],
-        "summary_source_ids": [
-          "EPR-ORG00025-S01"
-        ],
-        "registration_source_id": "EPR-ORG00025-S02",
-        "classification_provenance": [
-          {
-            "field": "technology_domains",
-            "code": "agent_builder_framework",
-            "source_ids": [
-              "EPR-ORG00025-S01"
-            ],
-            "assignment_basis": "external_research"
-          },
-          {
-            "field": "technology_domains",
-            "code": "foundation_infrastructure",
-            "source_ids": [
-              "EPR-ORG00025-S02"
-            ],
-            "assignment_basis": "association_registration"
-          },
-          {
-            "field": "business_domains",
-            "code": "general_enterprise",
-            "source_ids": [
-              "EPR-ORG00025-S01"
-            ],
-            "assignment_basis": "external_research"
-          },
-          {
-            "field": "business_domains",
-            "code": "developer_tools_it_infrastructure",
-            "source_ids": [
-              "EPR-ORG00025-S02"
-            ],
-            "assignment_basis": "association_registration"
-          }
-        ]
-      },
-      "company_profile": {
-        "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
-        "source_type": "editorial_research",
-        "source_label": "검토 완료한 등록·공개자료",
-        "status": "available",
-        "company_confirmed": false,
-        "sources": [
-          {
-            "source_id": "EPR-ORG00025-S01",
-            "source_type": "official",
-            "label": "공식 자료",
-            "url": "https://open-network.co.kr/",
-            "checked_at": "2026-10-16"
-          }
-        ],
-        "checked_at": "2026-10-17"
-      },
-      "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
-      "summary_source": "editorial_research",
-      "technology_domains": [
-        "foundation_infrastructure",
-        "agent_builder_framework"
-      ],
-      "business_domains": [
-        "developer_tools_it_infrastructure",
-        "general_enterprise"
-      ],
-      "operating_models": [],
-      "classification_source": "editorial_research",
-      "classification_completeness": "complete",
-      "classification_applicability": "product_or_service",
-      "parent_org_id": null,
-      "parent_organization": null
-    },
-    {
       "org_id": "ORG00154",
       "display_name": "오픈드래프트",
       "official_name": "오픈드래프트",
@@ -20155,6 +20034,159 @@
       ],
       "operating_models": [
         "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
+      "classification_completeness": "complete",
+      "classification_applicability": "product_or_service",
+      "parent_org_id": null,
+      "parent_organization": null
+    },
+    {
+      "org_id": "ORG00025",
+      "display_name": "오픈엔",
+      "official_name": "오픈엔",
+      "aliases": [
+        "(주)오픈네트웍시스템",
+        "오픈네트웍시스템"
+      ],
+      "org_type": "사업자",
+      "alliance_member_status": "회원사",
+      "website": "https://open-network.co.kr/",
+      "has_products": true,
+      "classification_status": "classified",
+      "products": [
+        {
+          "product_id": "PRD000174",
+          "name": "AX Foundry, Dify Enterprise",
+          "description": "[AX Foundry]\n1. 제품 소개\nAX Foundry는 직원들이 만든 AI를 회사가 관리하는 자산으로 바꿔 주는 기업 AI 통합 관제 플랫폼입니다. 사내 AI 에이전트와 ChatGPT, Claude, Gemini 같은 기업 구독형 AI 서비스 계정을 한곳에 등록합니다. 그리고 에이전트 권한, 보안, 비용, 운영을 기업의 정책과 승인 기준에 맞춰 하나의 플랫폼에서 관리할 수 있게 합니다.\n\n2. 주요 기능\n- AI 등록·연결: Dify, n8n 같은 빌더나 자체 개발 코드로 만든 에이전트를 가져와 연결합니다. 호환성 확인과 승인을 거쳐 회사 공식 AI로 등록합니다. 흩어져 있던 AI를 한곳에서 볼 수 있습니다.\n- 권한·보안 통제: AI 게이트웨이를 거치는 모든 호출에 대해 모델, 데이터, 사용자 권한을 정책대로 통제하고 기록합니다.\n- 운영·비용 관리: 에이전트별 사용량, 비용, 오류, 성능을 관측하고 분석합니다. 문제를 찾아 고친 뒤 다시 검증할 수 있습니다.\n- 기업 구독 AI 계정 관리: ChatGPT, Claude, Gemini 등 기업 구독 계정의 사용자와 사용량, 비용을 통합해서 관리합니다.\n\n3. 타깃 고객층\n- 부서마다 AI 에이전트가 늘고 있지만 몇 개가 있는지, 누가 책임지는지 파악하기 어려운 중견·대기업\n- 금융, 공공, 제조처럼 보안과 규제 요건이 엄격해서 AI 사용을 통제하고 기록해야 하는 기업 (금융위 AI 가이드라인 대응 등)\n- ChatGPT, Claude, Gemini 등 기업 구독 AI가 여러 개라서 비용과 계정을 한곳에서 관리하고 싶은 기업\n- 주요 담당자: CIO·CISO, IT 운영 및 보안 담당자, AX·DX 추진 조직\n\n[Dify Enterprise]\n1. 제품 소개\nDify Enterprise는 현업 담당자가 코딩 없이 실무에 맞는 AI 앱을 직접 만들 수 있는 글로벌 에이전트 빌더입니다. 프로토타입부터 실제 서비스 운영까지 하나의 플랫폼에서 이어집니다. 오픈엔은 국내 최초 Dify 공식 파트너로서 국내 엔터프라이즈 기업의 Dify 구축, 집체 교육, 기술지원을 제공합니다.\n\n2. 주요 기능\n- 드래그 앤 드롭 워크플로: 블록을 이어 붙이는 방식으로 업무 자동화와 AI 앱을 만듭니다.\n- 문서 기반 RAG: 사내 문서를 연결해 출처가 표시된 답변을 제공합니다.\n- 200개 이상의 모델 지원: GPT, Claude, Gemini부터 오픈소스 모델까지 업무에 맞게 골라 씁니다.\n- 에이전트와 양방향 MCP: 검색하고 실행하는 에이전트를 만들고, 외부 MCP 도구를 연결합니다. Dify 앱을 MCP 서버로 제공할 수도 있습니다.\n- 엔터프라이즈 운영: 에어갭, VPC, 온프레미스 설치를 지원합니다. 멀티 워크스페이스로 전사에 확산할 수 있고, 앱별 사용량, 비용, 로그를 관리합니다.\n- 보안 인증: SOC 2 Type I·II, ISO 27001:2022, GDPR\n\n3. 타깃 고객층\n- 개발 인력 없이 현업 부서가 직접 AI로 업무를 자동화하고 싶은 기업\n- 사내 데이터를 외부로 내보낼 수 없어 내부망 설치형 AI 개발 환경이 필요한 금융, 공공, 제조 기업\n- AI PoC를 넘어 전사로 확산하고 운영하려는 기업\n- 주요 담당자: 현업 실무자, AX·DX 추진 조직, IT 부서",
+          "core_technology": "[AX Foundry]\n핵심 기술(Core Technology)\n모든 AI 호출이 AX Foundry의 AI 게이트웨이를 거치도록 연결하는 구조가 핵심입니다. 실행 엔진을 새로 만들지 않고, Dify, n8n, 자체 개발 에이전트, 기업 구독 AI를 그대로 연결합니다. 호출할 때마다 권한, 모델, 데이터 정책을 적용하고 사용량, 비용, 로그를 기록합니다. 이렇게 쌓인 운영 데이터로 에이전트를 관측하고 분석해서 개선합니다.\n\n[Dify Enterprise]\n핵심 기술(Core Technology)\nLLM 앱을 이루는 요소인 프롬프트, RAG, 도구 호출, 에이전트를 블록 형태로 만든 비주얼 워크플로 엔진입니다.",
+          "target_market": "국내 / 에이전트 개발을 이제 시작하거나, 이미 에이전트 도입을 했지만 관리가 어려운 기업.",
+          "competitors": "AX Foundry 경쟁사: Kong AI Gateway, LiteLLM / Dify 경쟁사: n8n, Microsoft Copilot Studio",
+          "core_competitiveness": "기술적 우위 (성능, 정확도, 독자 기술 등), 기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "[AX Foundry]\n- 핵심 경쟁력·차별화 포인트:\n일반적인 게이트웨이나 보안 도구는 AI 호출을 막는 데서 끝납니다. AX Foundry는 등록, 통제, 운영, 개선, 자산화까지 AI의 전체 수명주기를 하나의 플랫폼에서 관리합니다. 사내 자체 개발 에이전트도 어디에서 만든 AI든 실행 환경을 바꾸지 않고 즉시 연결하여 관리할 수 있습니다. ChatGPT, Claude, Gemini 등 기업 구독형 AI 서비스는 제공사마다 관리 콘솔이 따로 있어 계정과 비용을 파악하기 어렵습니다. AX Foundry는 이 정보를 하나의 플랫폼으로 통합하고 사내 SSO 계정과 매칭하여 누가 어떤 AI를 얼마나 쓰는지 한눈에 파악하고 관리할 수 있습니다.\n\n[Dify Enterprise]\n- 핵심 경쟁력·차별화 포인트:\n오픈엔은 국내 최초 Dify 공식 파트너입니다. 글로벌에서 검증된 노코딩 에이전트 빌더를 국내 기업 환경에 맞게 설치하고, 교육과 L2 기술지원까지 함께 제공합니다. 특히 대기업을 대상으로 Dify 실습 중심의 AI 집체 교육을 운영합니다. 현업이 AI를 직접 다루고 업무용 AI 앱을 만들 수 있도록 역량을 키워, 도입에서 끝나지 않고 실제 AI 전환으로 이어지게 돕습니다.",
+          "use_cases": "[AX Foundry]\n- 활용 사례 및 사용 현황·실적:\n사내 개발 에이전트를 AX Foundry에 등록하고 사내 데이터와 연결한 뒤 검증과 승인을 거쳐 현업에 배포합니다. 운영 중에 발견된 오류는 고친 뒤 다시 검증하고, 배포된 에이전트는 다른 부서도 쓸 수 있는 안전한 회사의 자산이 됩니다.\n\n[Dify Enterprise]\n- 활용 사례 및 사용 현황·실적:\n- D제조사는 Dify로 AI 사원을 만들어 연 24,000시간을 절감했습니다.\n- E증권사는 4주 만에 시스템을 구축해 반복 문의의 80%를 자율 처리하고 있으며, 정확도는 90%입니다.\n- S제조사는 사내 AI 앱 1,100개를 만들어 50개 현장에 배치했습니다.",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "manufacturing_smart_factory",
+            "finance_insurance_fintech",
+            "general_enterprise"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "not_applicable"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
+      "has_survey2": false,
+      "has_integrated_survey": false,
+      "ecosystem_role": "business_provider",
+      "editorial_profile": {
+        "profile_id": "EPR-ORG00025",
+        "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
+        "registration_summary": "LLMOps 플랫폼과 ONS AX Foundry 서비스를 제공한다.",
+        "source_type": "editorial_research",
+        "company_confirmed": false,
+        "technology_domains": [
+          "foundation_infrastructure",
+          "agent_builder_framework"
+        ],
+        "business_domains": [
+          "developer_tools_it_infrastructure",
+          "general_enterprise"
+        ],
+        "operating_models": [],
+        "sources": [
+          {
+            "source_id": "EPR-ORG00025-S01",
+            "source_type": "official",
+            "label": "공식 자료",
+            "url": "https://open-network.co.kr/",
+            "checked_at": "2026-10-16"
+          },
+          {
+            "source_id": "EPR-ORG00025-S02",
+            "source_type": "association_registration_seed",
+            "label": "최초 회원사 등록자료",
+            "url": null,
+            "checked_at": "2026-10-16"
+          }
+        ],
+        "summary_source_ids": [
+          "EPR-ORG00025-S01"
+        ],
+        "registration_source_id": "EPR-ORG00025-S02",
+        "classification_provenance": [
+          {
+            "field": "technology_domains",
+            "code": "agent_builder_framework",
+            "source_ids": [
+              "EPR-ORG00025-S01"
+            ],
+            "assignment_basis": "external_research"
+          },
+          {
+            "field": "technology_domains",
+            "code": "foundation_infrastructure",
+            "source_ids": [
+              "EPR-ORG00025-S02"
+            ],
+            "assignment_basis": "association_registration"
+          },
+          {
+            "field": "business_domains",
+            "code": "general_enterprise",
+            "source_ids": [
+              "EPR-ORG00025-S01"
+            ],
+            "assignment_basis": "external_research"
+          },
+          {
+            "field": "business_domains",
+            "code": "developer_tools_it_infrastructure",
+            "source_ids": [
+              "EPR-ORG00025-S02"
+            ],
+            "assignment_basis": "association_registration"
+          }
+        ]
+      },
+      "company_profile": {
+        "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
+        "source_type": "editorial_research",
+        "source_label": "검토 완료한 등록·공개자료",
+        "status": "available",
+        "company_confirmed": false,
+        "sources": [
+          {
+            "source_id": "EPR-ORG00025-S01",
+            "source_type": "official",
+            "label": "공식 자료",
+            "url": "https://open-network.co.kr/",
+            "checked_at": "2026-10-16"
+          }
+        ],
+        "checked_at": "2026-10-17"
+      },
+      "summary": "Dify Enterprise 기반으로 사내 AI 앱과 에이전트를 구축하고 운영하도록 지원한다.",
+      "summary_source": "editorial_research",
+      "technology_domains": [
+        "foundation_infrastructure",
+        "agent_builder_framework",
+        "domain_specific_agent_service"
+      ],
+      "business_domains": [
+        "manufacturing_smart_factory",
+        "finance_insurance_fintech",
+        "developer_tools_it_infrastructure",
+        "general_enterprise"
+      ],
+      "operating_models": [
+        "not_applicable"
       ],
       "classification_source": "mixed",
       "classification_completeness": "complete",
@@ -34443,12 +34475,6 @@
       "profile_id": "EPR-ORG00109"
     },
     {
-      "entry_id": "organization:ORG00025",
-      "entry_type": "organization_profile",
-      "org_id": "ORG00025",
-      "profile_id": "EPR-ORG00025"
-    },
-    {
       "entry_id": "organization:ORG00154",
       "entry_type": "organization_profile",
       "org_id": "ORG00154",
@@ -34465,6 +34491,18 @@
       "entry_type": "organization_profile",
       "org_id": "ORG00301",
       "profile_id": "EPR-ORG00301"
+    },
+    {
+      "entry_id": "product:PRD000174",
+      "entry_type": "product",
+      "org_id": "ORG00025",
+      "product_id": "PRD000174"
+    },
+    {
+      "entry_id": "organization:ORG00025",
+      "entry_type": "organization_profile",
+      "org_id": "ORG00025",
+      "profile_id": "EPR-ORG00025"
     },
     {
       "entry_id": "organization:ORG00002",
