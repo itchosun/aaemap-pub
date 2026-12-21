@@ -28,7 +28,7 @@ export const CONTACT_CONFIG = {
   linkText: "문의 접수 폼",
 
   // 링크 주소 (현재: mailto:, 추후: 구글폼 등 URL로 교체 가능)
-  linkUrl: "https://forms.gle/45khxgLhxoGPPxtb6",
+  linkUrl: "https://forms.gle/38ATrQfUc87LGHW99",
 
   // 문의 안내 문구 접미사
   suffixText: "을 이용해 주세요.",
