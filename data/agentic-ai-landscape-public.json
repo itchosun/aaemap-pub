@@ -1,13 +1,13 @@
 {
   "meta": {
     "schema_version": "1.4",
-    "generated_at": "2026-12-28T22:57:30+09:00",
+    "generated_at": "2026-12-31T21:41:47+09:00",
     "total_organizations": 330,
     "total_products": 174,
     "classified_organizations": 325,
     "unclassified_organizations": 5,
     "source_database_schema": "v9+organization_profiles/1.3",
-    "source_database_sha256": "3c58ac970e85769e064a95ffb4a6d0609dbc3c5d57c99d86e334ffd7754ff514",
+    "source_database_sha256": "9220905d0b2c0682d1a3605a0f9e9c2c43b389fd132b896da203696df0f0bccc",
     "total_source_organizations": 331,
     "relationship_only_organizations": 1,
     "total_company_introductions": 324,
@@ -464,6 +464,175 @@
       ],
       "operating_models": [],
       "classification_source": "editorial_research",
+      "classification_completeness": "complete",
+      "classification_applicability": "product_or_service",
+      "parent_org_id": null,
+      "parent_organization": null
+    },
+    {
+      "org_id": "ORG00210",
+      "display_name": "KT",
+      "official_name": "케이티",
+      "aliases": [
+        "주식회사 케이티"
+      ],
+      "org_type": "사업자",
+      "alliance_member_status": "회원사",
+      "website": "https://corp.kt.com",
+      "has_products": true,
+      "classification_status": "classified",
+      "products": [
+        {
+          "product_id": "PRD000160",
+          "name": "KT Agentic AI 서비스(마이AI,미디어 Agent) 및 개인형 AI Agent 플랫폼(KT Claw) 등",
+          "description": "KT Agentic AI 서비스 중 마이AI Agent 는 KT 고객대상으로 제공중인 마이케이티 앱에 개인별 상황에 적합한 요금제 및 상품 조합을 추천, 설계하는 AI Agent 입니다. 미디어 Agent 는 지니TV 이용고객 대상으로 고객의 시청 이력 및 선호도, 이용맥락을 분석하여 개인형 맞춤 컨텐츠 추천과 대화형 질의응답을 지원하는 Agent입니다. KT Claw는 개인형 자율 실행 AI Agent 플랫폼으로 개인 사용자의 PC 환경에서 일상과 업무 환경에서 개인 맞춤형 AI비서 및 자율 실행서비스를 활용할 수 있습니다.",
+          "core_technology": "사용자의 의도와 맥락을 이해하고, 개인별 맞춤형 서비스 제공을 지원하는 Context,Memory 기반 개인화 AI기술을 개발하고 있으며, Multi-Agent Orchestration 및 Tool, Skill연동 기술을 통해 Agent 간 협업과 자율적 작업 수행을 지원하며, 멀티 LLM-Model Routing 및 AI 가드레일으로 Agent 실행의 효율성 및 신뢰성 향상을 추진중입니다.",
+          "target_market": "국내",
+          "competitors": "국내 주요 통신사(SKT,LG유플러스) 및 Agentic AI 선도기업",
+          "core_competitiveness": "기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
+          "differentiation": "통신,미디어 분야의 서비스 운영 경험과 고객 접점을 기반으로 실제 고객 서비스에 Agentic AI 기술을 적용하고 개인 맞춤형 서비스로 확장할 수 있는 역량",
+          "use_cases": "마이AI는 마이케이티 앱에 요금제, 부가서비스, 멤버십 등 14개 영역별 AI Agent 를 적용하여 고객 맞춤형 정보안내와 서비스를 지원하고 있습니다. 미디어 Agent는 지니TV 에 대화형 AI Agent 를 적용, 자연어 기반 콘텐츠 검색과 추천 및 개인화된 시청경험을 제공하고 있습니다. KT Claw는 정부의 대국민 AI확산사업인 모두의AI 와 연계하여 서비스 적용을 추진중입니다. (26.12월 공개예정)",
+          "technology_domains": [
+            "agent_builder_framework",
+            "domain_specific_agent_service"
+          ],
+          "business_domains": [
+            "media_content_entertainment",
+            "customer_service_aicc_crm"
+          ],
+          "business_domain_customs": [],
+          "operating_models": [
+            "multi_agent_collaboration"
+          ],
+          "source_type": "survey"
+        }
+      ],
+      "has_survey1": true,
+      "has_survey2": false,
+      "has_integrated_survey": false,
+      "ecosystem_role": "business_provider",
+      "editorial_profile": {
+        "profile_id": "EPR-ORG00210",
+        "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
+        "registration_summary": "믿:음 모델과 산업 특화 AI, RAG·에이전트 오케스트레이션 기술을 개발한다.",
+        "source_type": "editorial_research",
+        "company_confirmed": false,
+        "technology_domains": [
+          "foundation_infrastructure",
+          "agent_builder_framework",
+          "domain_specific_agent_service"
+        ],
+        "business_domains": [
+          "customer_service_aicc_crm",
+          "developer_tools_it_infrastructure",
+          "general_enterprise"
+        ],
+        "operating_models": [],
+        "sources": [
+          {
+            "source_id": "EPR-ORG00210-S01",
+            "source_type": "official",
+            "label": "공식 자료",
+            "url": "https://enterprise.kt.com/resource/files/KT_AICC_ACen_20221116.pdf",
+            "checked_at": "2026-10-16"
+          },
+          {
+            "source_id": "EPR-ORG00210-S02",
+            "source_type": "association_registration_seed",
+            "label": "최초 회원사 등록자료",
+            "url": null,
+            "checked_at": "2026-10-16"
+          }
+        ],
+        "summary_source_ids": [
+          "EPR-ORG00210-S01"
+        ],
+        "registration_source_id": "EPR-ORG00210-S02",
+        "classification_provenance": [
+          {
+            "field": "technology_domains",
+            "code": "domain_specific_agent_service",
+            "source_ids": [
+              "EPR-ORG00210-S01"
+            ],
+            "assignment_basis": "external_research"
+          },
+          {
+            "field": "technology_domains",
+            "code": "foundation_infrastructure",
+            "source_ids": [
+              "EPR-ORG00210-S02"
+            ],
+            "assignment_basis": "association_registration"
+          },
+          {
+            "field": "technology_domains",
+            "code": "agent_builder_framework",
+            "source_ids": [
+              "EPR-ORG00210-S02"
+            ],
+            "assignment_basis": "association_registration"
+          },
+          {
+            "field": "business_domains",
+            "code": "customer_service_aicc_crm",
+            "source_ids": [
+              "EPR-ORG00210-S01"
+            ],
+            "assignment_basis": "external_research"
+          },
+          {
+            "field": "business_domains",
+            "code": "developer_tools_it_infrastructure",
+            "source_ids": [
+              "EPR-ORG00210-S02"
+            ],
+            "assignment_basis": "association_registration"
+          },
+          {
+            "field": "business_domains",
+            "code": "general_enterprise",
+            "source_ids": [
+              "EPR-ORG00210-S02"
+            ],
+            "assignment_basis": "association_registration"
+          }
+        ]
+      },
+      "company_profile": {
+        "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
+        "source_type": "editorial_research",
+        "source_label": "검토 완료한 등록·공개자료",
+        "status": "available",
+        "company_confirmed": false,
+        "sources": [
+          {
+            "source_id": "EPR-ORG00210-S01",
+            "source_type": "official",
+            "label": "공식 자료",
+            "url": "https://enterprise.kt.com/resource/files/KT_AICC_ACen_20221116.pdf",
+            "checked_at": "2026-10-16"
+          }
+        ],
+        "checked_at": "2026-10-17"
+      },
+      "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
+      "summary_source": "editorial_research",
+      "technology_domains": [
+        "foundation_infrastructure",
+        "agent_builder_framework",
+        "domain_specific_agent_service"
+      ],
+      "business_domains": [
+        "media_content_entertainment",
+        "customer_service_aicc_crm",
+        "developer_tools_it_infrastructure",
+        "general_enterprise"
+      ],
+      "operating_models": [
+        "multi_agent_collaboration"
+      ],
+      "classification_source": "mixed",
       "classification_completeness": "complete",
       "classification_applicability": "product_or_service",
       "parent_org_id": null,
@@ -25381,175 +25550,6 @@
       "parent_organization": null
     },
     {
-      "org_id": "ORG00210",
-      "display_name": "케이티",
-      "official_name": "케이티",
-      "aliases": [
-        "주식회사 케이티"
-      ],
-      "org_type": "사업자",
-      "alliance_member_status": "회원사",
-      "website": "https://corp.kt.com",
-      "has_products": true,
-      "classification_status": "classified",
-      "products": [
-        {
-          "product_id": "PRD000160",
-          "name": "KT Agentic AI 서비스(마이AI,미디어 Agent) 및 개인형 AI Agent 플랫폼(KT Claw) 등",
-          "description": "KT Agentic AI 서비스 중 마이AI Agent 는 KT 고객대상으로 제공중인 마이케이티 앱에 개인별 상황에 적합한 요금제 및 상품 조합을 추천, 설계하는 AI Agent 입니다. 미디어 Agent 는 지니TV 이용고객 대상으로 고객의 시청 이력 및 선호도, 이용맥락을 분석하여 개인형 맞춤 컨텐츠 추천과 대화형 질의응답을 지원하는 Agent입니다. KT Claw는 개인형 자율 실행 AI Agent 플랫폼으로 개인 사용자의 PC 환경에서 일상과 업무 환경에서 개인 맞춤형 AI비서 및 자율 실행서비스를 활용할 수 있습니다.",
-          "core_technology": "사용자의 의도와 맥락을 이해하고, 개인별 맞춤형 서비스 제공을 지원하는 Context,Memory 기반 개인화 AI기술을 개발하고 있으며, Multi-Agent Orchestration 및 Tool, Skill연동 기술을 통해 Agent 간 협업과 자율적 작업 수행을 지원하며, 멀티 LLM-Model Routing 및 AI 가드레일으로 Agent 실행의 효율성 및 신뢰성 향상을 추진중입니다.",
-          "target_market": "국내",
-          "competitors": "국내 주요 통신사(SKT,LG유플러스) 및 Agentic AI 선도기업",
-          "core_competitiveness": "기능 및 사용 편의성 (차별화된 기능, UI/UX 등)",
-          "differentiation": "통신,미디어 분야의 서비스 운영 경험과 고객 접점을 기반으로 실제 고객 서비스에 Agentic AI 기술을 적용하고 개인 맞춤형 서비스로 확장할 수 있는 역량",
-          "use_cases": "마이AI는 마이케이티 앱에 요금제, 부가서비스, 멤버십 등 14개 영역별 AI Agent 를 적용하여 고객 맞춤형 정보안내와 서비스를 지원하고 있습니다. 미디어 Agent는 지니TV 에 대화형 AI Agent 를 적용, 자연어 기반 콘텐츠 검색과 추천 및 개인화된 시청경험을 제공하고 있습니다. KT Claw는 정부의 대국민 AI확산사업인 모두의AI 와 연계하여 서비스 적용을 추진중입니다. (26.12월 공개예정)",
-          "technology_domains": [
-            "agent_builder_framework",
-            "domain_specific_agent_service"
-          ],
-          "business_domains": [
-            "media_content_entertainment",
-            "customer_service_aicc_crm"
-          ],
-          "business_domain_customs": [],
-          "operating_models": [
-            "multi_agent_collaboration"
-          ],
-          "source_type": "survey"
-        }
-      ],
-      "has_survey1": true,
-      "has_survey2": false,
-      "has_integrated_survey": false,
-      "ecosystem_role": "business_provider",
-      "editorial_profile": {
-        "profile_id": "EPR-ORG00210",
-        "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
-        "registration_summary": "믿:음 모델과 산업 특화 AI, RAG·에이전트 오케스트레이션 기술을 개발한다.",
-        "source_type": "editorial_research",
-        "company_confirmed": false,
-        "technology_domains": [
-          "foundation_infrastructure",
-          "agent_builder_framework",
-          "domain_specific_agent_service"
-        ],
-        "business_domains": [
-          "customer_service_aicc_crm",
-          "developer_tools_it_infrastructure",
-          "general_enterprise"
-        ],
-        "operating_models": [],
-        "sources": [
-          {
-            "source_id": "EPR-ORG00210-S01",
-            "source_type": "official",
-            "label": "공식 자료",
-            "url": "https://enterprise.kt.com/resource/files/KT_AICC_ACen_20221116.pdf",
-            "checked_at": "2026-10-16"
-          },
-          {
-            "source_id": "EPR-ORG00210-S02",
-            "source_type": "association_registration_seed",
-            "label": "최초 회원사 등록자료",
-            "url": null,
-            "checked_at": "2026-10-16"
-          }
-        ],
-        "summary_source_ids": [
-          "EPR-ORG00210-S01"
-        ],
-        "registration_source_id": "EPR-ORG00210-S02",
-        "classification_provenance": [
-          {
-            "field": "technology_domains",
-            "code": "domain_specific_agent_service",
-            "source_ids": [
-              "EPR-ORG00210-S01"
-            ],
-            "assignment_basis": "external_research"
-          },
-          {
-            "field": "technology_domains",
-            "code": "foundation_infrastructure",
-            "source_ids": [
-              "EPR-ORG00210-S02"
-            ],
-            "assignment_basis": "association_registration"
-          },
-          {
-            "field": "technology_domains",
-            "code": "agent_builder_framework",
-            "source_ids": [
-              "EPR-ORG00210-S02"
-            ],
-            "assignment_basis": "association_registration"
-          },
-          {
-            "field": "business_domains",
-            "code": "customer_service_aicc_crm",
-            "source_ids": [
-              "EPR-ORG00210-S01"
-            ],
-            "assignment_basis": "external_research"
-          },
-          {
-            "field": "business_domains",
-            "code": "developer_tools_it_infrastructure",
-            "source_ids": [
-              "EPR-ORG00210-S02"
-            ],
-            "assignment_basis": "association_registration"
-          },
-          {
-            "field": "business_domains",
-            "code": "general_enterprise",
-            "source_ids": [
-              "EPR-ORG00210-S02"
-            ],
-            "assignment_basis": "association_registration"
-          }
-        ]
-      },
-      "company_profile": {
-        "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
-        "source_type": "editorial_research",
-        "source_label": "검토 완료한 등록·공개자료",
-        "status": "available",
-        "company_confirmed": false,
-        "sources": [
-          {
-            "source_id": "EPR-ORG00210-S01",
-            "source_type": "official",
-            "label": "공식 자료",
-            "url": "https://enterprise.kt.com/resource/files/KT_AICC_ACen_20221116.pdf",
-            "checked_at": "2026-10-16"
-          }
-        ],
-        "checked_at": "2026-10-17"
-      },
-      "summary": "기업 고객센터의 AI 상담과 컨택센터 구축·운영 서비스를 제공한다.",
-      "summary_source": "editorial_research",
-      "technology_domains": [
-        "foundation_infrastructure",
-        "agent_builder_framework",
-        "domain_specific_agent_service"
-      ],
-      "business_domains": [
-        "media_content_entertainment",
-        "customer_service_aicc_crm",
-        "developer_tools_it_infrastructure",
-        "general_enterprise"
-      ],
-      "operating_models": [
-        "multi_agent_collaboration"
-      ],
-      "classification_source": "mixed",
-      "classification_completeness": "complete",
-      "classification_applicability": "product_or_service",
-      "parent_org_id": null,
-      "parent_organization": null
-    },
-    {
       "org_id": "ORG00310",
       "display_name": "케이티클라우드",
       "official_name": "케이티클라우드",
@@ -33149,6 +33149,18 @@
       "profile_id": "EPR-ORG00125"
     },
     {
+      "entry_id": "product:PRD000160",
+      "entry_type": "product",
+      "org_id": "ORG00210",
+      "product_id": "PRD000160"
+    },
+    {
+      "entry_id": "organization:ORG00210",
+      "entry_type": "organization_profile",
+      "org_id": "ORG00210",
+      "profile_id": "EPR-ORG00210"
+    },
+    {
       "entry_id": "product:PRD000172",
       "entry_type": "product",
       "org_id": "ORG00211",
@@ -34869,18 +34881,6 @@
       "entry_type": "product",
       "org_id": "ORG00156",
       "product_id": "PRD000061"
-    },
-    {
-      "entry_id": "product:PRD000160",
-      "entry_type": "product",
-      "org_id": "ORG00210",
-      "product_id": "PRD000160"
-    },
-    {
-      "entry_id": "organization:ORG00210",
-      "entry_type": "organization_profile",
-      "org_id": "ORG00210",
-      "profile_id": "EPR-ORG00210"
     },
     {
       "entry_id": "organization:ORG00310",
